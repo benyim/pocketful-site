@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7T94782QMJ.com.benyim.pocketful"],
+        "components": [
+          { "/": "/d/*", "comment": "A shared daily result: opens that board in the app" }
+        ]
+      }
+    ]
+  }
+}
