@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://playpocketful.com/guides/nonogram/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,11 +57,18 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Nonograms</div>
-  <h1>How to play Nonograms.</h1>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/nonogram.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Nonograms</div>
+      <h1>How to play Nonograms.</h1>
+    </div>
+  </div>
   <p class="lede">Nonograms, also called Picross or Griddlers, are grids you fill in from number clues along the edges. Here is the first board in Pocketful, and the three ideas that solve it.</p>
   <p class="meta">About 5 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/nonogram.jpg" src="/demos/nonogram.mp4" aria-label="Nonograms being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
@@ -72,7 +80,7 @@
   <div class="wrap">
     <h2>Reading a clue.</h2>
     <p>A clue lists the runs of filled squares in that line, in order, with at least one empty square between runs. So a row clue of <b>2 2</b> means two filled squares, a gap of one or more, then two more filled squares. A clue of <b>2</b> on its own means one run of two, somewhere in the line.</p>
-    <div class="rule">Each number is a run of filled squares. Runs appear in the order listed, and neighbouring runs are separated by at least one empty square.</div>
+    <div class="rule">Each number is a run of filled squares. Runs appear in the order listed, and neighboring runs are separated by at least one empty square.</div>
     <figure class="fig"><div class="frame"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The empty Nonogram board with the top row and left column tinted to show which clues belong to them" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="247.0" y="246.0" width="874.0" height="165.2" rx="14"/><rect class="mk-band" x="247.0" y="246.0" width="165.2" height="874.0" rx="14"/></svg></div><figcaption>The top row's clue is 2 2. The left column's clue is 3 1.</figcaption></figure>
   </div>
 </section>
@@ -102,6 +110,13 @@
     <h2>Idea three: cross the lines.</h2>
     <p>Every square belongs to a row and a column, and each new fill changes what the other clue allows. When a run is complete, X the squares around it. When a line's clues are all placed, X everything else. Then read the clues that cross it. Beginner boards fall to this back and forth alone.</p>
     <figure class="fig"><div class="frame"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed 5 by 5 Nonogram board with every clue satisfied" width="1181" height="1181" loading="lazy"></picture></div><figcaption>The finished board: every row and column matches its clue.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Go further: the techniques.</h2>
+    <p>Past the opening, boards are solved by a short ladder of named moves: simple spaces, glue, punctuation, forcing. Each has its own guide on a real Medium board, in the order you will need them.</p>
+    <div class="ladder"><a href="/guides/nonogram/techniques/"><b>Nonogram strategies, easiest first</b><span>The whole ladder, and how to solve without guessing.</span></a><a href="/guides/nonogram/simple-boxes/"><b>1. Simple boxes</b><span>The overlap that starts every board.</span></a><a href="/guides/nonogram/simple-spaces/"><b>2. Simple spaces</b><span>Squares no run can reach.</span></a><a href="/guides/nonogram/glue/"><b>3. Glue</b><span>A filled square near an edge drags its run along.</span></a><a href="/guides/nonogram/forcing/"><b>5. Forcing</b><span>A gap too small for any run is crossed off.</span></a><a href="/guides/nonogram/cross-referencing/"><b>7. Cross-referencing</b><span>Rows feed columns feed rows.</span></a></div>
   </div>
 </section>
 <section id="questions">

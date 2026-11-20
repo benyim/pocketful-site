@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://playpocketful.com/apple-touch-icon.png?v=9">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=8">
 <style>
   .gamelist { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 56px; }
   .game { display: flex; align-items: center; gap: 20px; padding: 18px 0; border-top: 1px solid var(--hairline); text-decoration: none; }
@@ -67,7 +67,7 @@
 <body>
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -103,7 +103,7 @@
       </a>
       <a class="game" href="/guides/seeds/">
         <img src="/icons/mark-seeds.png?v=9" alt="" width="64" height="64">
-        <div><b>Seeds</b><span>The seeds on a tile are its neighbours' colours.</span></div>
+        <div><b>Seeds</b><span>The seeds on a tile are its neighbors' colors.</span></div>
       </a>
       <a class="game" href="/guides/stars/">
         <img src="/icons/mark-stars.png?v=9" alt="" width="64" height="64">
@@ -119,7 +119,7 @@
       </a>
       <a class="game" href="/guides/duets/">
         <img src="/icons/mark-duets.png?v=9" alt="" width="64" height="64">
-        <div><b>Duets</b><span>Two colours, balance, never three in a row.</span></div>
+        <div><b>Duets</b><span>Two colors, balance, never three in a row.</span></div>
       </a>
       <a class="game" href="/guides/slink/">
         <img src="/icons/mark-slink.png?v=9" alt="" width="64" height="64">
@@ -138,6 +138,30 @@
         <div><b>Bridges</b><span>Link the islands, exact numbers, nothing crossing.</span></div>
       </a>
     </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="kicker">Sudoku techniques</div>
+    <h2>Go deeper into Sudoku.</h2>
+    <p class="sectionlede">Every technique past the basics, taught on a real board from the app, in the order a stalled board asks for them.</p>
+    <div class="ladder"><a href="/guides/sudoku/techniques/"><b>Sudoku strategies, easiest first</b><span>The whole ladder, and how to solve a hard board without guessing.</span></a><a href="/guides/sudoku/naked-singles/"><b>1. Naked singles</b><span>A square with one candidate left.</span></a><a href="/guides/sudoku/hidden-singles/"><b>2. Hidden singles</b><span>A digit with one place left in its row, column or box.</span></a><a href="/guides/sudoku/pointing-pairs/"><b>3. Pointing pairs</b><span>A digit stuck to one line inside a box clears that line.</span></a><a href="/guides/sudoku/box-line-reduction/"><b>4. Box-line reduction</b><span>A digit stuck to one box inside a line clears that box.</span></a><a href="/guides/sudoku/naked-pairs/"><b>5. Naked pairs</b><span>Two squares, the same two candidates.</span></a><a href="/guides/sudoku/naked-triples/"><b>6. Naked triples</b><span>Three squares sharing three candidates.</span></a><a href="/guides/sudoku/hidden-pairs/"><b>7. Hidden pairs</b><span>Two digits that only fit in the same two squares.</span></a><a href="/guides/sudoku/x-wing/"><b>8. X-Wing</b><span>A rectangle of candidates clears two columns.</span></a><a href="/guides/sudoku/swordfish/"><b>9. Swordfish</b><span>The X-Wing idea on three rows.</span></a><a href="/guides/sudoku/xy-wing/"><b>10. XY-Wing</b><span>Three two-candidate squares that rule a digit out.</span></a></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="kicker">Nonogram techniques</div>
+    <h2>Go deeper into Nonograms.</h2>
+    <p class="sectionlede">Picross, Griddlers, Hanjie: the same puzzle, and the same seven moves solve every board. Each taught on a real board from the app.</p>
+    <div class="ladder"><a href="/guides/nonogram/techniques/"><b>Nonogram strategies, easiest first</b><span>The whole ladder, and how to solve without guessing.</span></a><a href="/guides/nonogram/simple-boxes/"><b>1. Simple boxes</b><span>The overlap that starts every board.</span></a><a href="/guides/nonogram/simple-spaces/"><b>2. Simple spaces</b><span>Squares no run can reach, crossed off.</span></a><a href="/guides/nonogram/glue/"><b>3. Glue</b><span>A filled square near an edge drags its run along.</span></a><a href="/guides/nonogram/punctuation/"><b>4. Punctuation</b><span>A finished run gets a cross at each end.</span></a><a href="/guides/nonogram/forcing/"><b>5. Forcing</b><span>A gap too small for any run is crossed off.</span></a><a href="/guides/nonogram/joining-and-splitting/"><b>6. Joining and splitting</b><span>When filled squares must connect, and when they cannot.</span></a><a href="/guides/nonogram/cross-referencing/"><b>7. Cross-referencing</b><span>Rows feed columns feed rows.</span></a></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="kicker">Star Battle techniques</div>
+    <h2>Go deeper into Stars.</h2>
+    <p class="sectionlede">Stars is Star Battle, the puzzle behind LinkedIn Queens. Five moves solve nearly every board, each taught on a real board from the app.</p>
+    <div class="ladder"><a href="/guides/stars/techniques/"><b>Star Battle strategies, easiest first</b><span>The whole ladder, and how to solve Queens-style boards without guessing.</span></a><a href="/guides/stars/last-square/"><b>1. The last square</b><span>A row, column or region with one option left takes the star.</span></a><a href="/guides/stars/region-in-a-line/"><b>2. A region in one line</b><span>A region that fits inside one row claims that row.</span></a><a href="/guides/stars/line-in-a-region/"><b>3. A line in one region</b><span>A row that fits inside one region claims that region.</span></a><a href="/guides/stars/touching-every-option/"><b>4. Touching every option</b><span>A square next to all of a unit's options can never hold a star.</span></a><a href="/guides/stars/counting/"><b>5. Counting regions</b><span>Two regions in two rows use those rows up.</span></a></div>
   </div>
 </section>
 <section>
@@ -168,7 +192,7 @@
       </a>
       <a class="game" href="/guides/companions/">
         <img src="/icons/twist-seeds.png?v=9" alt="" width="64" height="64">
-        <div><b>Companions Seeds</b><span>Every gem must touch its own colour.</span></div>
+        <div><b>Companions Seeds</b><span>Every gem must touch its own color.</span></div>
       </a>
       <a class="game" href="/guides/twins/">
         <img src="/icons/twist-stars.png?v=9" alt="" width="64" height="64">
@@ -184,7 +208,7 @@
       </a>
       <a class="game" href="/guides/trio/">
         <img src="/icons/twist-duets.png?v=9" alt="" width="64" height="64">
-        <div><b>Trio Duets</b><span>A third colour joins the balance.</span></div>
+        <div><b>Trio Duets</b><span>A third color joins the balance.</span></div>
       </a>
       <a class="game" href="/guides/portals/">
         <img src="/icons/twist-slink.png?v=9" alt="" width="64" height="64">

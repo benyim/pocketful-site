@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://playpocketful.com/guides/bridges/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,11 +57,18 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Bridges</div>
-  <h1>How to play Bridges.</h1>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/bridges.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Bridges</div>
+      <h1>How to play Bridges.</h1>
+    </div>
+  </div>
   <p class="lede">Bridges is Pocketful's Hashiwokakero, or Hashi. Islands with numbers, and you throw bridges between them until every number is met and every island is connected. Start with the islands that have no choice.</p>
   <p class="meta">About 4 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/bridges.jpg" src="/demos/bridges.mp4" aria-label="Bridges being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
@@ -72,14 +80,14 @@
   <div class="wrap">
     <h2>The rules.</h2>
     <div class="rule">Every island gets exactly as many bridges as its number. Up to two bridges can join the same pair. Bridges never cross, and in the end every island is connected to every other.</div>
-    <p>Drag out of an island toward its neighbour to throw a bridge. Drag the same pair again for a second bridge. Tap a bridge to remove it.</p>
+    <p>Drag out of an island toward its neighbor to throw a bridge. Drag the same pair again for a second bridge. Tap a bridge to remove it.</p>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2>Islands with one way out.</h2>
-    <p>Look at each island and count its possible neighbours: the islands it could reach in a straight line. An island whose number matches what it can reach has no choice, and a 1 with a single neighbour is the simplest case of all.</p>
-    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The Bridges board with the corner island ringed and its only possible bridge shown as a dashed line" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="1051.1" cy="129.5" r="58.0"/><line class="mk-cand" x1="1051.1" y1="129.5" x2="436.7" y2="129.5"/></svg></div><div class="f"><picture><source srcset="img/02-one.webp" type="image/webp"><img src="img/02-one.png" alt="The Bridges board with one bridge placed and two more single-neighbour islands ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="743.9" cy="283.1" r="58.0"/><circle class="mk-ring" cx="436.7" cy="897.5" r="58.0"/></svg></div><div class="f"><picture><source srcset="img/03-ones.webp" type="image/webp"><img src="img/03-ones.png" alt="The Bridges board with three bridges placed and the top 2's remaining bridge shown dashed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="436.7" cy="129.5" r="58.0"/><line class="mk-cand" x1="436.7" y1="129.5" x2="436.7" y2="590.3"/></svg></div><div class="f"><picture><source srcset="img/04-two.webp" type="image/webp"><img src="img/04-two.png" alt="The Bridges board with four bridges placed and the last bridge shown dashed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="436.7" cy="590.3" r="58.0"/><line class="mk-cand" x1="436.7" y1="590.3" x2="743.9" y2="590.3"/></svg></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Bridges board with five bridges linking all six islands" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The 1 in the top-right corner can only reach one island, the 2 to its left. Its single bridge goes there.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Two more 1s each see just one neighbour: the 1 under the top row reaches only the 2 below it, and the bottom 1 reaches only the 3 above it.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Now the top 2 has one bridge and needs one more. Its only other neighbour is the 3 below it.</span><span class="c" data-i="3" hidden><span class="step">4.</span>The 3 has two bridges now, and one island left to reach: the 2 to its right. That bridge finishes it.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Every number met, and all six islands in one connected network.</span></figcaption></figure>
+    <p>Look at each island and count its possible neighbors: the islands it could reach in a straight line. An island whose number matches what it can reach has no choice, and a 1 with a single neighbor is the simplest case of all.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The Bridges board with the corner island ringed and its only possible bridge shown as a dashed line" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="1051.1" cy="129.5" r="58.0"/><line class="mk-cand" x1="1051.1" y1="129.5" x2="436.7" y2="129.5"/></svg></div><div class="f"><picture><source srcset="img/02-one.webp" type="image/webp"><img src="img/02-one.png" alt="The Bridges board with one bridge placed and two more single-neighbor islands ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="743.9" cy="283.1" r="58.0"/><circle class="mk-ring" cx="436.7" cy="897.5" r="58.0"/></svg></div><div class="f"><picture><source srcset="img/03-ones.webp" type="image/webp"><img src="img/03-ones.png" alt="The Bridges board with three bridges placed and the top 2's remaining bridge shown dashed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="436.7" cy="129.5" r="58.0"/><line class="mk-cand" x1="436.7" y1="129.5" x2="436.7" y2="590.3"/></svg></div><div class="f"><picture><source srcset="img/04-two.webp" type="image/webp"><img src="img/04-two.png" alt="The Bridges board with four bridges placed and the last bridge shown dashed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-ring" cx="436.7" cy="590.3" r="58.0"/><line class="mk-cand" x1="436.7" y1="590.3" x2="743.9" y2="590.3"/></svg></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Bridges board with five bridges linking all six islands" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The 1 in the top-right corner can only reach one island, the 2 to its left. Its single bridge goes there.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Two more 1s each see just one neighbor: the 1 under the top row reaches only the 2 below it, and the bottom 1 reaches only the 3 above it.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Now the top 2 has one bridge and needs one more. Its only other neighbor is the 3 below it.</span><span class="c" data-i="3" hidden><span class="step">4.</span>The 3 has two bridges now, and one island left to reach: the 2 to its right. That bridge finishes it.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Every number met, and all six islands in one connected network.</span></figcaption></figure>
   </div>
 </section>
 <section id="questions">

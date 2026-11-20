@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Play Peeks: A Beginner's Walkthrough | Pocketful</title>
-<meta name="description" content="Learn Peeks, Pocketful's one-of-everything tile puzzle: fill the board so every shape and colour pair appears once, using the peeks below the board as clues. The first board, step by step.">
+<meta name="description" content="Learn Peeks, Pocketful's one-of-everything tile puzzle: fill the board so every shape and color pair appears once, using the peeks below the board as clues. The first board, step by step.">
 <link rel="canonical" href="https://playpocketful.com/guides/peeks/">
 <meta property="og:title" content="How to play Peeks: a beginner's walkthrough">
-<meta property="og:description" content="Every shape and colour pair once. The peeks show you where.">
+<meta property="og:description" content="Every shape and color pair once. The peeks show you where.">
 <meta property="og:image" content="https://playpocketful.com/guides/peeks/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,7 +23,7 @@
       "@type": "Article",
       "@id": "https://playpocketful.com/guides/peeks/#article",
       "headline": "How to play Peeks: a beginner's walkthrough",
-      "description": "Learn Peeks, Pocketful's one-of-everything tile puzzle: fill the board so every shape and colour pair appears once, using the peeks below the board as clues. The first board, step by step.",
+      "description": "Learn Peeks, Pocketful's one-of-everything tile puzzle: fill the board so every shape and color pair appears once, using the peeks below the board as clues. The first board, step by step.",
       "image": "https://playpocketful.com/guides/peeks/img/og.png",
       "author": {"@type": "Person", "name": "Ben Yim"},
       "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,37 +57,44 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Peeks</div>
-  <h1>How to play Peeks.</h1>
-  <p class="lede">Peeks is a tile puzzle: every combination of shape and colour appears on the board exactly once, and the little cards under the board, the peeks, show you fragments of where. Match the peeks, then finish with the one-of-each rule.</p>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/peeks.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Peeks</div>
+      <h1>How to play Peeks.</h1>
+    </div>
+  </div>
+  <p class="lede">Peeks is a tile puzzle: every combination of shape and color appears on the board exactly once, and the little cards under the board, the peeks, show you fragments of where. Match the peeks, then finish with the one-of-each rule.</p>
   <p class="meta">About 4 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/peeks.jpg" src="/demos/peeks.mp4" aria-label="Peeks being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
-    <p>A 3 by 3 board with three shapes and three colours, so nine tiles in all. The board starts empty. Below it sit the <b>peeks</b>: small windows onto the finished board, showing some tiles fully, some as just a shape or just a colour, and some not at all.</p>
-    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-01-board.webp" type="image/webp"><img src="img/phone-01-board.png" alt="The Pocketful Peeks screen with an empty 3 by 3 board, three peek cards below it, and a shape and colour palette" width="800" height="1420" loading="lazy"></picture></div><figcaption>Starter level 1. An empty board, three peeks, and the brush below: a shape and a colour to paint with.</figcaption></figure>
+    <p>A 3 by 3 board with three shapes and three colors, so nine tiles in all. The board starts empty. Below it sit the <b>peeks</b>: small windows onto the finished board, showing some tiles fully, some as just a shape or just a color, and some not at all.</p>
+    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-01-board.webp" type="image/webp"><img src="img/phone-01-board.png" alt="The Pocketful Peeks screen with an empty 3 by 3 board, three peek cards below it, and a shape and color palette" width="800" height="1420" loading="lazy"></picture></div><figcaption>Starter level 1. An empty board, three peeks, and the brush below: a shape and a color to paint with.</figcaption></figure>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2>The rule.</h2>
-    <div class="rule">Every shape and colour pair appears on the board exactly once. Every peek matches the finished board somewhere, in the position and orientation shown.</div>
-    <p>Pick a shape and a colour on the brush, then tap a square to paint it. Tap the selected shape or colour to switch it off and paint half a tile, a note for later.</p>
+    <div class="rule">Every shape and color pair appears on the board exactly once. Every peek matches the finished board somewhere, in the position and orientation shown.</div>
+    <p>Pick a shape and a color on the brush, then tap a square to paint it. Tap the selected shape or color to switch it off and paint half a tile, a note for later.</p>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2>Match the biggest peek first.</h2>
     <p>A peek the size of the whole board can only sit one way. Copy everything it shows outright, and treat its half-tiles as notes.</p>
-    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The empty 3 by 3 Peeks board" width="880" height="880" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/02-bigpeek.webp" type="image/webp"><img src="img/02-bigpeek.png" alt="The Peeks board with seven tiles painted, the bottom-left square ringed and the middle-left square outlined" width="880" height="880" loading="lazy"></picture><svg viewBox="0 0 880 880" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="75.0" y="590.0" width="234.0" height="234.0" rx="16"/><rect class="mk-cand" x="75.0" y="332.0" width="234.0" height="234.0" rx="16"/></svg></div><div class="f"><picture><source srcset="img/03-shape.webp" type="image/webp"><img src="img/03-shape.png" alt="The Peeks board with eight tiles painted and the last empty square outlined" width="880" height="880" loading="lazy"></picture><svg viewBox="0 0 880 880" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="75.0" y="332.0" width="234.0" height="234.0" rx="16"/></svg></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Peeks board with nine different shape and colour tiles" width="880" height="880" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The first peek is 3 by 3, as big as the board, so it is the board. Seven of its squares show a full tile.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Paint those seven. The peek shows the bottom-left square as a square shape with no colour, and says nothing about the middle-left square.</span><span class="c" data-i="2" hidden><span class="step">3.</span>One of each: the squares on the board are yellow and green so far, so the bottom-left square is the blue one. Paint it.</span><span class="c" data-i="3" hidden><span class="step">4.</span>The last square takes the only pair not on the board yet: a blue circle. Nine squares, nine different tiles.</span></figcaption></figure>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The empty 3 by 3 Peeks board" width="880" height="880" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/02-bigpeek.webp" type="image/webp"><img src="img/02-bigpeek.png" alt="The Peeks board with seven tiles painted, the bottom-left square ringed and the middle-left square outlined" width="880" height="880" loading="lazy"></picture><svg viewBox="0 0 880 880" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="75.0" y="590.0" width="234.0" height="234.0" rx="16"/><rect class="mk-cand" x="75.0" y="332.0" width="234.0" height="234.0" rx="16"/></svg></div><div class="f"><picture><source srcset="img/03-shape.webp" type="image/webp"><img src="img/03-shape.png" alt="The Peeks board with eight tiles painted and the last empty square outlined" width="880" height="880" loading="lazy"></picture><svg viewBox="0 0 880 880" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="75.0" y="332.0" width="234.0" height="234.0" rx="16"/></svg></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Peeks board with nine different shape and color tiles" width="880" height="880" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The first peek is 3 by 3, as big as the board, so it is the board. Seven of its squares show a full tile.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Paint those seven. The peek shows the bottom-left square as a square shape with no color, and says nothing about the middle-left square.</span><span class="c" data-i="2" hidden><span class="step">3.</span>One of each: the squares on the board are yellow and green so far, so the bottom-left square is the blue one. Paint it.</span><span class="c" data-i="3" hidden><span class="step">4.</span>The last square takes the only pair not on the board yet: a blue circle. Nine squares, nine different tiles.</span></figcaption></figure>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2>Reading the smaller peeks.</h2>
-    <p>Smaller peeks need placing: slide them around the board in your head until every tile they show lines up with what you already know. A peek that shows only a colour or only a shape is still a clue, because it rules out every square that disagrees.</p>
-    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-03-shape.webp" type="image/webp"><img src="img/phone-03-shape.png" alt="The Pocketful Peeks screen with the board nearly finished and the peek cards below it" width="800" height="1420" loading="lazy"></picture></div><figcaption>The peeks under the board. Each one greys out as the board comes to match it.</figcaption></figure>
+    <p>Smaller peeks need placing: slide them around the board in your head until every tile they show lines up with what you already know. A peek that shows only a color or only a shape is still a clue, because it rules out every square that disagrees.</p>
+    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-03-shape.webp" type="image/webp"><img src="img/phone-03-shape.png" alt="The Pocketful Peeks screen with the board nearly finished and the peek cards below it" width="800" height="1420" loading="lazy"></picture></div><figcaption>The peeks under the board. Each one grays out as the board comes to match it.</figcaption></figure>
   </div>
 </section>
 <section id="questions">

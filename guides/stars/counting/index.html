@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Battle Counting: Two Regions in Two Rows | Pocketful</title>
+<meta name="description" content="The counting technique for Star Battle and Queens: if two regions fit inside the same two rows, those rows' stars are theirs, and every other square in the rows is out. The same with three regions in three rows. Learn both on real Hard boards from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/stars/counting/">
+<meta property="og:title" content="Counting: when two regions use up two rows between them">
+<meta property="og:description" content="Lime and pink fit inside the top two rows. The orange squares in row 2 are out.">
+<meta property="og:image" content="https://playpocketful.com/guides/stars/counting/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/stars/counting/#article",
+      "headline": "Counting: when two regions use up two rows between them",
+      "description": "The counting technique for Star Battle and Queens: if two regions fit inside the same two rows, those rows' stars are theirs, and every other square in the rows is out. The same with three regions in three rows. Learn both on real Hard boards from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/stars/counting/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/stars/counting/",
+      "about": {"@type": "Thing", "name": "Star Battle"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Stars", "item": "https://playpocketful.com/guides/stars/"},
+        {"@type": "ListItem", "position": 4, "name": "Counting regions", "item": "https://playpocketful.com/guides/stars/counting/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/stars.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Stars &middot; Techniques</div>
+      <h1>Counting regions.</h1>
+    </div>
+  </div>
+  <p class="lede">The region-in-a-line idea, scaled up. Two regions that between them only use two rows need those rows' two stars, so no other region can have a star in either row. Three regions in three rows works the same way. The move that breaks Hard and Expert boards open. Shown on real boards from the app.</p>
+  <p class="meta">About 5 minutes &middot; Fifth technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What counting is.</h2>
+    <div class="rule">If N regions have all their open squares within the same N rows (or columns), those rows' N stars belong to those regions. Cross out every square in those rows that belongs to any other region.</div>
+    <p>Each row gets one star and each region gets one star. Two regions crammed into two rows need two stars, and the rows only have two to give. So the rows are spoken for, and a square in those rows from a third region can never be starred. The mirror holds too: two rows whose open squares lie in two regions claim those regions.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="An 8 by 8 Stars board from Pocketful with the top two rows tinted and the lime and pink regions ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="1054.0" height="121.2" rx="14"/><rect class="mk-band" x="66.0" y="196.2" width="1054.0" height="121.2" rx="14"/><rect class="mk-ring" x="72.0" y="69.0" width="242.5" height="109.2" rx="16"/><rect class="mk-ring" x="205.2" y="202.2" width="109.2" height="109.2" rx="16"/><rect class="mk-ring" x="338.5" y="69.0" width="775.5" height="109.2" rx="16"/><rect class="mk-ring" x="338.5" y="202.2" width="109.2" height="109.2" rx="16"/><rect class="mk-ring" x="738.2" y="202.2" width="375.8" height="109.2" rx="16"/></svg></div><figcaption>Hard level 248 in Pocketful, five moves in. The lime region and the pink region both lie entirely in the top two rows.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Two regions, two rows.</h2>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top two rows tinted with the lime and pink regions ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="1054.0" height="121.2" rx="14"/><rect class="mk-band" x="66.0" y="196.2" width="1054.0" height="121.2" rx="14"/><rect class="mk-ring" x="72.0" y="69.0" width="242.5" height="109.2" rx="16"/><rect class="mk-ring" x="205.2" y="202.2" width="109.2" height="109.2" rx="16"/><rect class="mk-ring" x="338.5" y="69.0" width="775.5" height="109.2" rx="16"/><rect class="mk-ring" x="338.5" y="202.2" width="109.2" height="109.2" rx="16"/><rect class="mk-ring" x="738.2" y="202.2" width="375.8" height="109.2" rx="16"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The two orange squares in row 2 crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="1054.0" height="121.2" rx="14"/><rect class="mk-band" x="66.0" y="196.2" width="1054.0" height="121.2" rx="14"/><line class="mk-x" x1="495.7" y1="226.2" x2="557.0" y2="287.5"/><line class="mk-x" x1="557.0" y1="226.2" x2="495.7" y2="287.5"/><line class="mk-x" x1="629.0" y1="226.2" x2="690.3" y2="287.5"/><line class="mk-x" x1="690.3" y1="226.2" x2="629.0" y2="287.5"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board with two orange squares crossed out" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Lime has three squares, pink has ten, and every one of them is in row 1 or row 2. Two regions, two rows.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Rows 1 and 2 have two stars to give, and lime and pink need both. The two orange squares in row 2 belong to a third region, so they are out.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Two crosses, and the orange region is down to one square in row 3: a last square. The counting move did not place a star, but it decided one.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Three regions, three columns.</h2>
+    <p>The same count with one more of each. It is harder to see, because three regions rarely look like they share three lines until you check.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/03-three-before.webp" type="image/webp"><img src="img/03-three-before.png" alt="The left three columns tinted" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="121.2" height="1054.0" rx="14"/><rect class="mk-band" x="199.2" y="63.0" width="121.2" height="1054.0" rx="14"/><rect class="mk-band" x="332.5" y="63.0" width="121.2" height="1054.0" rx="14"/></svg></div><div class="f"><picture><source srcset="img/03-three-before.webp" type="image/webp"><img src="img/03-three-before.png" alt="Five squares in column 3 that belong to other regions crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="121.2" height="1054.0" rx="14"/><rect class="mk-band" x="199.2" y="63.0" width="121.2" height="1054.0" rx="14"/><rect class="mk-band" x="332.5" y="63.0" width="121.2" height="1054.0" rx="14"/><line class="mk-x" x1="362.5" y1="93.0" x2="423.8" y2="154.3"/><line class="mk-x" x1="423.8" y1="93.0" x2="362.5" y2="154.3"/><line class="mk-x" x1="362.5" y1="359.5" x2="423.8" y2="420.8"/><line class="mk-x" x1="423.8" y1="359.5" x2="362.5" y2="420.8"/><line class="mk-x" x1="362.5" y1="492.7" x2="423.8" y2="554.0"/><line class="mk-x" x1="423.8" y1="492.7" x2="362.5" y2="554.0"/><line class="mk-x" x1="362.5" y1="626.0" x2="423.8" y2="687.3"/><line class="mk-x" x1="423.8" y1="626.0" x2="362.5" y2="687.3"/><line class="mk-x" x1="362.5" y1="759.2" x2="423.8" y2="820.5"/><line class="mk-x" x1="423.8" y1="759.2" x2="362.5" y2="820.5"/></svg></div><div class="f"><picture><source srcset="img/04-three-after.webp" type="image/webp"><img src="img/04-three-after.png" alt="The board with five squares of column 3 crossed out" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Hard level 168, five moves in. Look at the left three columns: the lime region, the pink region and the dark region at the bottom all live entirely inside them.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Three regions need three stars, and the three columns have three to give. The grey and green squares in column 3 belong to other regions. Five crosses.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Column 3 is now almost entirely dark, and the grey region above has lost its left edge, which is where it gets pinned next.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>Count stars. The N rows contain exactly N stars. The N regions contain exactly N stars, and all of them are inside those rows. So the rows' N stars are the regions' N stars, with none left over. A square in the rows from any other region would be a star too many.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting it faster.</h2>
+    <ul><li><b>Start from a strip that almost works.</b> A region that spans two rows is half of a count. Look for a second region in the same two rows.</li><li><b>Edges and corners.</b> Regions packed into the top rows or left columns are the usual case, because the board edge keeps them compact.</li><li><b>Try both directions.</b> Regions in rows, regions in columns, rows in regions, columns in regions. Four reads per board.</li><li><b>Expert boards are built on this.</b> The 12 by 12 Expert tier is where counting with three and four units becomes the main event.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Is a region in one line just counting with N equal to one?</h3>
+    <p>Exactly. The ladder goes one, two, three. Each step is the same argument with a bigger count.</p>
+    <h3>Can the regions overlap more rows than N, as long as their open squares do not?</h3>
+    <p>Only the open squares matter. A region whose third row is fully crossed out counts as living in two rows.</p>
+    <h3>What comes after counting?</h3>
+    <p>Mostly more counting, with larger N, and combinations with the touching rule. The techniques on these five pages solve about nine in ten of the app's Hard boards without anything else; the rest need a longer chain of the same ideas.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/stars/techniques/">Star Battle techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/stars/touching-every-option/">&larr; Touching every option</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The boards on this page are Hard levels 248 and 168 in Pocketful. Play five moves into either, then count regions against rows.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

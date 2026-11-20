@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Battle: A Square That Touches Every Option Is Empty | Pocketful</title>
+<meta name="description" content="A Star Battle and Queens technique built on the no-touching rule: if a square is next to every remaining option of some row, column or region, that unit's star will touch it, so it can never hold a star itself. Learn it on a real board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/stars/touching-every-option/">
+<meta property="og:title" content="Touching every option: the no-touching rule used in reverse">
+<meta property="og:description" content="Column 1 has two options left, one above the other. The square beside both of them is out.">
+<meta property="og:image" content="https://playpocketful.com/guides/stars/touching-every-option/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/stars/touching-every-option/#article",
+      "headline": "Touching every option: the no-touching rule used in reverse",
+      "description": "A Star Battle and Queens technique built on the no-touching rule: if a square is next to every remaining option of some row, column or region, that unit's star will touch it, so it can never hold a star itself. Learn it on a real board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/stars/touching-every-option/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/stars/touching-every-option/",
+      "about": {"@type": "Thing", "name": "Star Battle"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Stars", "item": "https://playpocketful.com/guides/stars/"},
+        {"@type": "ListItem", "position": 4, "name": "Touching every option", "item": "https://playpocketful.com/guides/stars/touching-every-option/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/stars.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Stars &middot; Techniques</div>
+      <h1>Touching every option.</h1>
+    </div>
+  </div>
+  <p class="lede">Stars cannot touch, not even at a corner. So a square that sits next to every square some unit could still use is doomed: whichever one gets the star, this square is touching it. Shown on a real Medium board from the app.</p>
+  <p class="meta">About 4 minutes &middot; Fourth technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What it is.</h2>
+    <div class="rule">If a square touches every remaining open square of a row, column or region, that square cannot hold a star. Cross it out.</div>
+    <p>This is the no-touching rule turned into a tool. You do not know which of the unit's squares gets the star, and you do not need to. If the candidate squares are close together, there are squares that neighbor all of them, and those squares are out whichever way it falls.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A 7 by 7 Stars board from Pocketful with column 1 tinted, its two open squares ringed and the square beside them outlined" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="140.3" height="1054.0" rx="14"/><rect class="mk-ring" x="72.0" y="525.9" width="128.3" height="128.3" rx="16"/><rect class="mk-ring" x="72.0" y="678.1" width="128.3" height="128.3" rx="16"/><rect class="mk-cand" x="224.3" y="678.1" width="128.3" height="128.3" rx="16"/></svg></div><figcaption>Medium level 16 in Pocketful, three moves in. Column 1 has two open squares left, in rows 4 and 5. The green square beside them touches both.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find it.</h2>
+    <p>Find a unit with two or three options left that sit close together. Look at the squares around them, and cross any square that is adjacent, including diagonally, to all of them.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 1 tinted with its two open squares ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="66.0" y="63.0" width="140.3" height="1054.0" rx="14"/><rect class="mk-ring" x="72.0" y="525.9" width="128.3" height="128.3" rx="16"/><rect class="mk-ring" x="72.0" y="678.1" width="128.3" height="128.3" rx="16"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The two options ringed and the square beside both of them crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="72.0" y="525.9" width="128.3" height="128.3" rx="16"/><rect class="mk-ring" x="72.0" y="678.1" width="128.3" height="128.3" rx="16"/><line class="mk-x" x1="253.4" y1="707.3" x2="323.5" y2="777.3"/><line class="mk-x" x1="323.5" y1="707.3" x2="253.4" y2="777.3"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board with the green square crossed out" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Column 1 needs a star, and only rows 4 and 5 are open. The star is in one of those two blue squares.</span><span class="c" data-i="1" hidden><span class="step">2.</span>The green square in row 5, column 2 touches the row 4 square at its corner and the row 5 square along its side. Whichever gets the star, this square touches it. Cross it.</span><span class="c" data-i="2" hidden><span class="step">3.</span>One cross, and the green region is down to one square: a last square, and a star.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>The unit will get a star in one of its open squares. The square we are judging touches every one of them. So after the star is placed, it is touching a star, and a square touching a star cannot hold one. The conclusion is the same in every case, which makes it a proof, not a guess.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting it faster.</h2>
+    <ul><li><b>Two-square regions are the classic.</b> A domino region has up to six squares that touch both of its halves. All of them are out.</li><li><b>Short strips too.</b> For three squares in a row, the squares directly above and below the middle one touch all three.</li><li><b>Count neighbors, not colors.</b> The judged square can be any color. It is the geometry that rules it out.</li><li><b>Combine with the last square.</b> This technique rarely ends a line on its own; it takes one square from a region that was already thin.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Does the judged square have to touch all the options, or just most?</h3>
+    <p>All of them. If even one option does not touch it, there is a placement where the square survives, and the technique says nothing.</p>
+    <h3>Is this the same as the Queens 'between two' trick?</h3>
+    <p>Yes. In Queens guides it is often described for a two-square region: the squares adjacent to both are empty. The general form here works for any unit with few options.</p>
+    <h3>Can it eliminate several squares at once?</h3>
+    <p>Often. A two-square region sitting in the middle of the board can rule out six squares in one go, and each of those crosses feeds another unit.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/stars/techniques/">Star Battle techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/stars/line-in-a-region/">&larr; A line in one region</a><a class="pill" href="/guides/stars/counting/">Counting regions &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Medium level 16 in Pocketful. Make the first three eliminations and then read column 1.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

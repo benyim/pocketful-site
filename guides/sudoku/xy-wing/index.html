@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XY-Wing in Sudoku: Three Squares That Trap a Digit | Pocketful</title>
+<meta name="description" content="An XY-Wing is three squares with two candidates each: a pivot showing XY and two wings showing XZ and YZ. Whichever digit the pivot takes, one wing is Z, so no square that sees both wings can be Z. Learn it on a real Expert board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/sudoku/xy-wing/">
+<meta property="og:title" content="XY-Wing: a pivot, two wings, one digit ruled out">
+<meta property="og:description" content="A pivot showing 3 and 9, wings showing 2 and 3 and 2 and 9. One of the wings is a 2.">
+<meta property="og:image" content="https://playpocketful.com/guides/sudoku/xy-wing/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/sudoku/xy-wing/#article",
+      "headline": "XY-Wing: a pivot, two wings, one digit ruled out",
+      "description": "An XY-Wing is three squares with two candidates each: a pivot showing XY and two wings showing XZ and YZ. Whichever digit the pivot takes, one wing is Z, so no square that sees both wings can be Z. Learn it on a real Expert board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/sudoku/xy-wing/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/sudoku/xy-wing/",
+      "about": {"@type": "Thing", "name": "Sudoku"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Sudoku", "item": "https://playpocketful.com/guides/sudoku/"},
+        {"@type": "ListItem", "position": 4, "name": "XY-Wing", "item": "https://playpocketful.com/guides/sudoku/xy-wing/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku &middot; Techniques</div>
+      <h1>XY-Wing.</h1>
+    </div>
+  </div>
+  <p class="lede">A technique built from three squares that each show two candidates. Whichever digit the pivot takes, one of its two wings is forced to the shared digit, so any square that sees both wings loses it. The most common move past pairs and fish. Shown on a real Expert board.</p>
+  <p class="meta">About 6 minutes &middot; Tenth technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What an XY-Wing is.</h2>
+    <div class="rule">Three squares showing two candidates each: a pivot showing X and Y, a wing it sees showing X and Z, and another wing it sees showing Y and Z. Every square that sees both wings cannot be Z.</div>
+    <p>Two squares see each other when they share a row, a column or a box. The pivot must see both wings; the wings need not see each other. Z is the digit the wings share and the pivot lacks, and Z is what gets removed.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A Sudoku board from Pocketful with a pivot square ringed and arrows to its two wing squares" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="539.6" y="161.9" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="716.4" cy="86.9" r="50.4"/><circle class="mk-src" cx="86.9" cy="212.8" r="50.4"/><line class="mk-arrow" x1="619.0" y1="184.3" x2="687.9" y2="115.4" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="550.2" y1="212.8" x2="127.2" y2="212.8" marker-end="url(#mk-head)"/></svg></div><figcaption>Expert level 391 in Pocketful, five moves in. The ringed pivot shows 3 and 9. It sees a square in its box showing 2 and 3, and a square in its row showing 2 and 9.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find one.</h2>
+    <p>Find a square with exactly two candidates. Call them X and Y. Look along its row, column and box for a square showing X and a third digit Z, and another showing Y and that same Z. Then find the squares that see both of those wings and cross Z off them.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The pivot ringed with arrows to the wing showing 2 and 3 and the wing showing 2 and 9" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="539.6" y="161.9" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="716.4" cy="86.9" r="50.4"/><circle class="mk-src" cx="86.9" cy="212.8" r="50.4"/><line class="mk-arrow" x1="619.0" y1="184.3" x2="687.9" y2="115.4" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="550.2" y1="212.8" x2="127.2" y2="212.8" marker-end="url(#mk-head)"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The pivot and its two wings marked" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="539.6" y="161.9" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="716.4" cy="86.9" r="50.4"/><circle class="mk-src" cx="86.9" cy="212.8" r="50.4"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The two wings circled and the penciled 2 in two squares that see both wings crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-src" cx="716.4" cy="86.9" r="50.4"/><circle class="mk-src" cx="86.9" cy="212.8" r="50.4"/><line class="mk-dot-x" x1="201.5" y1="33.7" x2="224.2" y2="56.3"/><line class="mk-dot-x" x1="224.2" y1="33.7" x2="201.5" y2="56.3"/><line class="mk-dot-x" x1="453.3" y1="159.5" x2="475.9" y2="182.2"/><line class="mk-dot-x" x1="475.9" y1="159.5" x2="453.3" y2="182.2"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 2 tinted with its remaining square for a 2 ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="155.9" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-ring" x="161.9" y="791.3" width="101.9" height="101.9" rx="16"/><line class="mk-dot-x" x1="201.5" y1="33.7" x2="224.2" y2="56.3"/><line class="mk-dot-x" x1="224.2" y1="33.7" x2="201.5" y2="56.3"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board after placing the 2 in column 2" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The pivot, in row 2, shows 3 and 9. In the same box there is a square showing 2 and 3. In the same row there is a square showing 2 and 9. Two wings, both sharing the digit 2.</span><span class="c" data-i="1" hidden><span class="step">2.</span>If the pivot is 3, the box wing cannot be 3, so it is 2. If the pivot is 9, the row wing cannot be 9, so it is 2. One of the wings is a 2 either way.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Any square that sees both wings therefore cannot be a 2. Two squares do: one in row 1 that shares a row with one wing and a box with the other, and one in row 2 that shares a row with one and a box with the other. Their 2s are out.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Column 2 had two squares for its 2, and the top one just lost it. The square in row 7 is a hidden single.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Place the 2. Three two-candidate squares and a little case analysis, and the board moves again.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>The pivot is X or Y; there is nothing else it can be. If it is X, the wing showing X and Z loses its X and becomes Z. If it is Y, the other wing loses its Y and becomes Z. So in every case one wing is Z. A square that sees both wings would share a unit with whichever one is Z, and cannot hold Z itself.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting them faster.</h2>
+    <ul><li><b>Collect the two-candidate squares.</b> An XY-Wing is made only of these. On an Expert board with full notes there are usually several, and every one is a possible pivot.</li><li><b>From each pivot, look for wings that share a digit the pivot lacks.</b> That shared digit is Z. If the two wings share a digit the pivot also shows, it is not a wing.</li><li><b>The wings can be anywhere the pivot sees.</b> One in the row, one in the box is common. Two in the row, or one in the column, work just as well.</li><li><b>The payoff is in the overlap.</b> Only squares that see both wings are affected. Find the overlap before you decide the wing is worth it.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Does the XY-Wing place a digit?</h3>
+    <p>No. Like every technique past singles it removes candidates, and a single follows. Here the removal strands a column's 2.</p>
+    <h3>Is an XY-Wing a guess?</h3>
+    <p>It can feel like one, because you consider both cases for the pivot. But you never commit to either. The conclusion holds in both cases, which makes it a proof, not a trial.</p>
+    <h3>What comes after the XY-Wing?</h3>
+    <p>Chains, which link many two-candidate squares the same way, and uniqueness arguments. Most Expert boards in Pocketful that resist everything on this ladder need a short chain; a few need more. The ladder on this site stops here, where the techniques are still ones you can check by eye.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/sudoku/techniques/">Sudoku techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/sudoku/swordfish/">&larr; Swordfish</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Expert level 391 in Pocketful. Place the five singles the blue digits show, pencil the two-candidate squares, and find the pivot in row 2.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

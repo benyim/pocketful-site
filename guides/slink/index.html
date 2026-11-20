@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://playpocketful.com/guides/slink/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,11 +57,18 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Slink</div>
-  <h1>How to play Slink.</h1>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/slink.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Slink</div>
+      <h1>How to play Slink.</h1>
+    </div>
+  </div>
   <p class="lede">Slink asks for one unbroken trail that covers every square of the grid and passes the numbered squares in order. The trick is to look before you draw: the corners tell you where the trail has to go.</p>
   <p class="meta">About 4 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/slink.jpg" src="/demos/slink.mp4" aria-label="Slink being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
@@ -72,13 +80,13 @@
   <div class="wrap">
     <h2>The rule.</h2>
     <div class="rule">Draw one trail from 1 that covers every square exactly once and reaches the numbers in order, finishing on the last one.</div>
-    <p>Slide your finger from 1 across neighbouring squares to draw. Slide back off the tip to rewind, or tap an earlier part of your trail to jump back to it.</p>
+    <p>Slide your finger from 1 across neighboring squares to draw. Slide back off the tip to rewind, or tap an earlier part of your trail to jump back to it.</p>
   </div>
 </section>
 <section>
   <div class="wrap">
     <h2>Reading the board.</h2>
-    <p>Before drawing, find the squares with the fewest ways in and out. A corner square has two neighbours, so the trail must enter by one and leave by the other. Numbers near corners settle the route.</p>
+    <p>Before drawing, find the squares with the fewest ways in and out. A corner square has two neighbors, so the trail must enter by one and leave by the other. Numbers near corners settle the route.</p>
     <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The Slink board with the starting square ringed and arrows showing the route up to the 2" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="610.4" y="609.4" width="244.7" height="244.7" rx="16"/><line class="mk-arrow" x1="732.8" y1="645.8" x2="732.8" y2="549.0" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="732.8" y1="377.1" x2="732.8" y2="280.3" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="818.7" y1="194.3" x2="915.5" y2="194.3" marker-end="url(#mk-head)"/></svg></div><div class="f"><picture><source srcset="img/02-to2.webp" type="image/webp"><img src="img/02-to2.png" alt="The Slink board with the trail drawn to the 2 and arrows down the right edge to the 3" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><line class="mk-arrow" x1="1001.4" y1="280.3" x2="1001.4" y2="377.1" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="1001.4" y1="549.0" x2="1001.4" y2="645.8" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="1001.4" y1="817.7" x2="1001.4" y2="914.5" marker-end="url(#mk-head)"/></svg></div><div class="f"><picture><source srcset="img/03-to3.webp" type="image/webp"><img src="img/03-to3.png" alt="The Slink board with the trail at the 3 and arrows along the bottom row to the 4" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><line class="mk-arrow" x1="915.5" y1="1000.4" x2="818.7" y2="1000.4" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="646.8" y1="1000.4" x2="550.0" y2="1000.4" marker-end="url(#mk-head)"/><line class="mk-arrow" x1="378.1" y1="1000.4" x2="281.3" y2="1000.4" marker-end="url(#mk-head)"/></svg></div><div class="f"><picture><source srcset="img/04-to4.webp" type="image/webp"><img src="img/04-to4.png" alt="The Slink board with the trail drawn from 1 through 4 around two edges" width="1181" height="1181" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Slink board with one trail covering every square" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>From 1, the 2 sits in the top-right corner. Going straight up and turning in reaches it and leaves the rest of the board open.</span><span class="c" data-i="1" hidden><span class="step">2.</span>From the 2 in the corner there is only one way on: down. The 3 sits in the bottom-right corner, straight below.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Another corner. The only way out of the 3 is left along the bottom, straight to the 4.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Four numbers in, and the trail has swept the whole right and bottom edge. What is left is the top-left block, with 5 and 6 inside it.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Up the left edge to the 5 in the corner, then one step right and down to end on 6. Every square covered, numbers in order.</span></figcaption></figure>
   </div>
 </section>

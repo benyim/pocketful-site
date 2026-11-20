@@ -49,8 +49,10 @@
   /* padding-block only: the shorthand `padding: 22px 0` was zeroing out
      .wrap's horizontal padding (same specificity, declared later), which
      pushed the header text to the screen edge on phones. */
-  .nav { display: flex; align-items: baseline; gap: 14px; padding-block: 22px; }
-  .nav .name { font-weight: 900; font-size: 1.3rem; letter-spacing: -0.01em; }
+  .nav { display: flex; align-items: center; gap: 14px; padding-block: 22px; }
+  .nav .name { font-weight: 900; font-size: 1.3rem; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: 10px; }
+  /* The app icon beside the wordmark, iOS-rounded, sized to the cap height. */
+  .nav .appicon { width: 30px; height: 30px; border-radius: 24%; box-shadow: 0 1px 3px rgba(33,33,56,0.18); }
   .nav .spacer { flex: 1; }
   .nav a {
     margin-left: 22px; text-decoration: none; font-weight: 800; font-size: 0.78rem;
@@ -73,7 +75,7 @@
   }
   .wheel {
     position: relative; width: var(--wheel); height: var(--wheel);
-    /* Explicit centring: auto margins cannot go negative, so a wheel
+    /* Explicit centering: auto margins cannot go negative, so a wheel
        wider than the screen would pin to the left edge. */
     margin-left: calc(50% - var(--wheel) / 2); pointer-events: none;
   }
@@ -107,6 +109,7 @@
   .ring img:nth-child(14) { --a: 334.286deg; }
   @media (prefers-reduced-motion: reduce) {
     .ring { animation: none; }
+    .showcase .clip, .showcase .chip { transition: none; }
   }
   /* The copy sits in the wheel's eye. */
   .hero .eye {
@@ -130,6 +133,51 @@
   }
   .applink:hover { transform: translateY(-2px); box-shadow: 0 7px 14px rgba(0,0,0,0.16); opacity: 0.88; }
   .applink:active { transform: scale(0.97); }
+
+
+  /* ---- See it played: one real solve per game, the 14 in rotation.
+     Two stacked <video>s double-buffer (the next clip loads while this
+     one plays); a chip row in hue order jumps; the bar under the active
+     chip runs the clip's length. Muted + playsinline so phones autoplay.
+     Reduced motion: poster + play button, nothing moves on its own. ---- */
+  .showcase .stage {
+    margin-top: 48px; display: grid; grid-template-columns: minmax(0, 460px) 1fr;
+    gap: 56px; align-items: center;
+  }
+  /* The board and nothing else (Ben, 2026-11-07): no card round the clip,
+     each board sits at its own shape inside a square stage. */
+  .showcase .screen { position: relative; aspect-ratio: 1; max-width: 100%; }
+  .showcase .clip {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+    opacity: 0; transition: opacity 0.35s ease;
+  }
+  .showcase .clip.on { opacity: 1; }
+  .showcase .playbtn {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 76px; height: 76px; border-radius: 50%; border: 0; cursor: pointer;
+    background: var(--ink); color: #fff; font-size: 1.6rem; padding-left: 6px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+  }
+  .showcase .about { text-align: left; }
+  .showcase .about .mark { width: 72px; height: 72px; border-radius: 17px; }
+  .showcase .about h3 { margin-top: 16px; font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 900; line-height: 1.1; }
+  .showcase .about p { margin-top: 10px; color: var(--ink-soft); font-weight: 600; font-size: 1.08rem; max-width: 34ch; }
+  .showcase .ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+  .showcase .ctas .applink { margin-top: 0; }
+  .showcase .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 44px; }
+  .showcase .chip {
+    appearance: none; border: 0; background: none; padding: 0 0 10px; cursor: pointer;
+    position: relative; width: 52px; opacity: 0.42;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .showcase .chip img { display: block; width: 52px; height: 52px; border-radius: 13px; }
+  .showcase .chip:hover { opacity: 0.85; }
+  .showcase .chip[aria-selected="true"] { opacity: 1; transform: translateY(-3px); }
+  .showcase .chip .bar {
+    position: absolute; left: 8px; right: 8px; bottom: 2px; height: 3px; border-radius: 2px;
+    background: var(--ink); transform: scaleX(0); transform-origin: left; opacity: 0;
+  }
+  .showcase .chip[aria-selected="true"] .bar { opacity: 1; }
 
   /* ---- Ruled sections ---- */
   section { border-top: 1px solid var(--hairline); padding: 92px 0; }
@@ -224,6 +272,13 @@
 
   @media (max-width: 760px) {
     section { padding: 64px 0; }
+    .showcase .stage { grid-template-columns: 1fr; gap: 28px; }
+    .showcase .about { text-align: center; }
+    .showcase .about p { margin-left: auto; margin-right: auto; }
+    .showcase .ctas { justify-content: center; }
+    .showcase .chips { gap: 8px; }
+    .showcase .chip, .showcase .chip img { width: 44px; }
+    .showcase .chip img { height: 44px; border-radius: 11px; }
     .gamelist { grid-template-columns: 1fr; gap: 0; }
     .band, .band.flip { grid-template-columns: 1fr; gap: 40px; }
     .band.flip .copy { order: 0; }
@@ -241,7 +296,7 @@
 
 <header>
   <div class="wrap nav">
-    <span class="name">Pocketful</span>
+    <span class="name"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</span>
     <span class="spacer"></span>
     <a href="/guides/">Guides</a>
     <a href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
@@ -273,6 +328,47 @@
         <p class="lede">Sudoku, Nonograms, and a whole shelf of beautiful logic games, with a fresh set of daily challenges every day.</p>
         <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEE IT PLAYED -->
+<section class="showcase" id="played">
+  <div class="wrap">
+    <div class="kicker">Live from the app</div>
+    <h2>See it all click into place.</h2>
+    <p class="sectionlede">Real levels, solved move by move, exactly as they feel in your hand. Tap a game to switch.</p>
+    <div class="stage">
+      <div class="screen" id="screen">
+        <video class="clip on" muted playsinline preload="auto" poster="/demos/sudoku.jpg" aria-hidden="true"></video>
+        <video class="clip" muted playsinline preload="auto" aria-hidden="true"></video>
+        <button class="playbtn" type="button" aria-label="Play" hidden>&#9654;</button>
+      </div>
+      <div class="about" aria-live="polite">
+        <img class="mark" id="s-mark" src="/icons/mark-sudoku.png?v=9" alt="">
+        <h3 id="s-name">Sudoku</h3>
+        <p id="s-blurb">One through nine in every row, column and box.</p>
+        <div class="ctas">
+          <a class="applink" id="s-guide" href="/guides/sudoku/">How to play</a>
+          <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+        </div>
+      </div>
+    </div>
+    <div class="chips" role="tablist" aria-label="Games">
+      <button class="chip" role="tab" type="button" aria-selected="true" aria-label="Sudoku"><img src="/icons/sudoku.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Pipes"><img src="/icons/pipes.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Tumble"><img src="/icons/tumble.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Nonograms"><img src="/icons/nonogram.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Quilts"><img src="/icons/quilts.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Seeds"><img src="/icons/seeds.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Stars"><img src="/icons/stars.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Scoot"><img src="/icons/scoot.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Towers"><img src="/icons/towers.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Duets"><img src="/icons/duets.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Slink"><img src="/icons/slink.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Peeks"><img src="/icons/peeks.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Sums"><img src="/icons/sums.png?v=9" alt=""><i class="bar"></i></button>
+      <button class="chip" role="tab" type="button" aria-selected="false" aria-label="Bridges"><img src="/icons/bridges.png?v=9" alt=""><i class="bar"></i></button>
     </div>
   </div>
 </section>
@@ -458,5 +554,57 @@
   })();
 </script>
 
+<script>
+(function () {
+  // See it played: 14 real solves in rotation (hue order), see the .showcase CSS note.
+  var G = [{"s": "sudoku", "n": "Sudoku", "b": "One through nine in every row, column and box."}, {"s": "pipes", "n": "Pipes", "b": "Spin every piece until the water reaches everything."}, {"s": "tumble", "n": "Tumble", "b": "Tip the block end over end to the ring."}, {"s": "nonogram", "n": "Nonograms", "b": "Follow the edge clues to fill the right squares."}, {"s": "quilts", "n": "Quilts", "b": "Cut the grid into patches that match their numbers."}, {"s": "seeds", "n": "Seeds", "b": "Read the seeds to color every tile."}, {"s": "stars", "n": "Stars", "b": "One star per row, column and region. None may touch."}, {"s": "scoot", "n": "Scoot", "b": "Slide the blocks clear and escape the wall."}, {"s": "towers", "n": "Towers", "b": "Line up the skyline so the edges see just enough."}, {"s": "duets", "n": "Duets", "b": "Balance two colors, never three in a row."}, {"s": "slink", "n": "Slink", "b": "One unbroken trail through every square, in order."}, {"s": "peeks", "n": "Peeks", "b": "Nine tiles, no repeats. The little cards show you where."}, {"s": "sums", "n": "Sums", "b": "Place the tiles so every equation is true."}, {"s": "bridges", "n": "Bridges", "b": "Link every island into one connected network."}];
+  var sc = document.getElementById('screen'); if (!sc) return;
+  var vids = sc.querySelectorAll('video'), btn = sc.querySelector('.playbtn');
+  var chips = [].slice.call(document.querySelectorAll('.showcase .chip'));
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur = 0, i = 0;
+  function load(v, k) { v.poster = '/demos/' + G[k].s + '.jpg'; v.src = '/demos/' + G[k].s + '.mp4'; v.dataset.k = k; v.load(); }
+  function bar(d) {
+    var b = chips[i].querySelector('.bar');
+    b.style.transition = 'none'; b.style.transform = 'scaleX(0)'; void b.offsetWidth;
+    if (d > 0) { b.style.transition = 'transform ' + d + 's linear'; b.style.transform = 'scaleX(1)'; }
+  }
+  function freeze() { var b = chips[i].querySelector('.bar'); b.style.transform = getComputedStyle(b).transform; b.style.transition = 'none'; }
+  function start(v) {
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { btn.hidden = false; });
+  }
+  function show(k, user) {
+    i = (k + G.length) % G.length;
+    var prev = vids[cur], next = vids[1 - cur], g = G[i];
+    if (next.dataset.k !== String(i)) load(next, i);
+    document.getElementById('s-mark').src = '/icons/mark-' + g.s + '.png?v=9';
+    document.getElementById('s-name').textContent = g.n;
+    document.getElementById('s-blurb').textContent = g.b;
+    document.getElementById('s-guide').href = '/guides/' + g.s + '/';
+    chips.forEach(function (c, j) { c.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+    prev.pause(); prev.classList.remove('on'); next.classList.add('on'); cur = 1 - cur;
+    try { next.currentTime = 0; } catch (e) {}
+    bar(0);
+    if (reduce && !user) { btn.hidden = false; return; }
+    start(next);
+    load(prev, (i + 1) % G.length);   // the one after, ready before it is needed
+  }
+  vids.forEach(function (v) {
+    v.addEventListener('playing', function () { if (v === vids[cur]) { btn.hidden = true; bar(v.duration - v.currentTime); } });
+    v.addEventListener('pause', function () { if (v === vids[cur] && !v.ended) freeze(); });
+    v.addEventListener('ended', function () { if (v === vids[cur]) show(i + 1); });
+  });
+  chips.forEach(function (c, j) { c.addEventListener('click', function () { show(j, true); }); });
+  btn.addEventListener('click', function () { start(vids[cur]); });
+  load(vids[0], 0); load(vids[1], 1);
+  if (reduce) { btn.hidden = false; return; }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { var v = vids[cur]; if (e.isIntersecting) { if (v.paused) start(v); } else if (!v.paused) v.pause(); });
+    }, { threshold: 0.35 }).observe(sc);
+  } else start(vids[0]);
+})();
+</script>
 </body>
 </html>

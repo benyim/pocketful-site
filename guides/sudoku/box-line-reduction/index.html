@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Box-Line Reduction in Sudoku (Claiming) | Pocketful</title>
+<meta name="description" content="Box-line reduction, also called claiming, is a locked candidates technique: a digit whose only places on a row or column fall inside one box is ruled out of the rest of that box. Explained on a real Hard board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/sudoku/box-line-reduction/">
+<meta property="og:title" content="Box-line reduction: when a line pins a digit to one box">
+<meta property="og:description" content="The mirror image of a pointing pair. A line claims a digit, and a box gives it up.">
+<meta property="og:image" content="https://playpocketful.com/guides/sudoku/box-line-reduction/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/sudoku/box-line-reduction/#article",
+      "headline": "Box-line reduction: when a line pins a digit to one box",
+      "description": "Box-line reduction, also called claiming, is a locked candidates technique: a digit whose only places on a row or column fall inside one box is ruled out of the rest of that box. Explained on a real Hard board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/sudoku/box-line-reduction/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/sudoku/box-line-reduction/",
+      "about": {"@type": "Thing", "name": "Sudoku"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Sudoku", "item": "https://playpocketful.com/guides/sudoku/"},
+        {"@type": "ListItem", "position": 4, "name": "Box-line reduction", "item": "https://playpocketful.com/guides/sudoku/box-line-reduction/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku &middot; Techniques</div>
+      <h1>Box-line reduction.</h1>
+    </div>
+  </div>
+  <p class="lede">The other half of locked candidates. When a row or column can only take a digit inside one box, that box must use one of those squares, and its other squares lose the digit. Also called claiming. Shown on a real Hard board.</p>
+  <p class="meta">About 5 minutes &middot; Fourth technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What box-line reduction is.</h2>
+    <div class="rule">If every square on a row (or column) that can still take a digit lies inside the same box, the digit must go in that box on that line, so it cannot go in the box's other squares.</div>
+    <p>A pointing pair pushes a digit out of a box and along a line. Box-line reduction runs the other way: the line claims the digit, and the box's squares off that line give it up. Same family, opposite direction, and in practice you look for both at once.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A Sudoku board from Pocketful with column 9 tinted, its two possible squares for a 4 outlined and a 4 in row 3 circled" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="1037.1" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-cand" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="1043.1" y="161.9" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="338.7" cy="338.7" r="50.4"/></svg></div><figcaption>Hard level 6 in Pocketful, seven moves in. The penciled 4s are every square in column 9 and in the top-right box that could still take a 4.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find one.</h2>
+    <p>Take a row or column and a digit it is missing. Mark the squares that could take it. If they all fall inside one box, cross the digit off every other square in that box.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 9 tinted, the two squares that can take a 4 outlined, and the blocking 4 in row 3 circled" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="1037.1" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-cand" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="1043.1" y="161.9" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="338.7" cy="338.7" r="50.4"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top-right box tinted, the two claimed squares ringed and three penciled 4s crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="785.3" y="30.0" width="365.7" height="365.7" rx="14"/><rect class="mk-ring" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-ring" x="1043.1" y="161.9" width="101.9" height="101.9" rx="16"/><line class="mk-x" x1="813.3" y1="58.0" x2="871.2" y2="115.9"/><line class="mk-x" x1="871.2" y1="58.0" x2="813.3" y2="115.9"/><line class="mk-x" x1="939.2" y1="58.0" x2="997.1" y2="115.9"/><line class="mk-x" x1="997.1" y1="58.0" x2="939.2" y2="115.9"/><line class="mk-x" x1="939.2" y1="183.9" x2="997.1" y2="241.8"/><line class="mk-x" x1="997.1" y1="183.9" x2="939.2" y2="241.8"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The square in row 2 that is now a naked single ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="917.2" y="161.9" width="101.9" height="101.9" rx="16"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board after placing the 6" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Column 9 needs a 4. Only its top two squares can take one: the third is blocked by the 4 in row 3, and the rest of the column is full. Both of those squares are in the top-right box.</span><span class="c" data-i="1" hidden><span class="step">2.</span>So the box's 4 is one of those two squares. Its three other penciled 4s, over on the left side of the box, are out.</span><span class="c" data-i="2" hidden><span class="step">3.</span>One of the squares that lost its 4 had only 4 and 6 penciled in. With the 4 gone it is a naked single: 6.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Place the 6. Nothing about that square looked solvable until the column claimed the 4.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>The column must hold the digit, and its only options are inside one box. The box must also hold the digit exactly once. If the box put it anywhere other than those column squares, the column would be left with nowhere to put its copy. So the box's copy is on the column, and the box's other squares cannot take it.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting them faster.</h2>
+    <ul><li><b>Look for lines with few gaps.</b> A row or column with two or three empty squares is where a digit's options collapse into one box.</li><li><b>Check the box's other squares before you move on.</b> The reduction is only useful if a square off the line was still showing the digit. If none was, nothing changes; try another digit.</li><li><b>Pair it with the pointing pair.</b> Run both checks on each box: does the box pin a digit to a line, and does a line pin a digit to the box? Either can be the move that unlocks a Hard board.</li><li><b>Notes make it visible.</b> On Hard boards, pencil every candidate for the digit you are chasing. Locked candidates are patterns in the notes, and they are hard to hold in your head.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Is this the same as a pointing pair?</h3>
+    <p>Same family, opposite direction. A pointing pair goes box to line; box-line reduction goes line to box. Some guides call them locked candidates type 1 and type 2, and some call this one claiming. The logic you apply is the same each time: a digit pinned to the overlap of a line and a box.</p>
+    <h3>Why does the name say reduction?</h3>
+    <p>Because it reduces the candidates in the box. No digit is placed; a few possibilities are taken away, and a single usually appears in their wake.</p>
+    <h3>When do Pocketful boards need it?</h3>
+    <p>Hard boards are generated so that every one of them needs locked candidates or more, and many need both kinds. Medium boards need them now and then.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/sudoku/techniques/">Sudoku techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/sudoku/pointing-pairs/">&larr; Pointing pairs</a><a class="pill" href="/guides/sudoku/naked-pairs/">Naked pairs &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Hard level 6 in Pocketful. Place the seven singles the blue digits show, then chase the 4s in column 9.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

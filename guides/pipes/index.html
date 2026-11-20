@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://playpocketful.com/guides/pipes/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,11 +57,18 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Pipes</div>
-  <h1>How to play Pipes.</h1>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/pipes.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Pipes</div>
+      <h1>How to play Pipes.</h1>
+    </div>
+  </div>
   <p class="lede">Pipes is the rotate-the-pieces puzzle: every piece is a bit of plumbing turned the wrong way, and you spin them until the water from the source flows into all of them. Start at the source and work outward.</p>
   <p class="meta">About 3 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/pipes.jpg" src="/demos/pipes.mp4" aria-label="Pipes being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
@@ -78,8 +86,8 @@
 <section>
   <div class="wrap">
     <h2>Start at the source.</h2>
-    <p>The source is the only piece you know is wet. Turn it so its openings point at neighbours that can accept water, then follow the water: each newly wet piece tells you which way the next one has to face.</p>
-    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The Pipes board with the source piece ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="602.5" y="601.5" width="259.2" height="259.2" rx="16"/></svg></div><div class="f"><picture><source srcset="img/02-source.webp" type="image/webp"><img src="img/02-source.png" alt="The Pipes board with the source turned and its three neighbours outlined" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="319.2" y="601.5" width="259.2" height="259.2" rx="16"/><rect class="mk-cand" x="885.8" y="601.5" width="259.2" height="259.2" rx="16"/><rect class="mk-cand" x="602.5" y="884.8" width="259.2" height="259.2" rx="16"/></svg></div><div class="f"><picture><source srcset="img/03-near.webp" type="image/webp"><img src="img/03-near.png" alt="The Pipes board with the source and its three neighbours connected and wet" width="1181" height="1181" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/04-more.webp" type="image/webp"><img src="img/04-more.png" alt="The Pipes board with about half the pieces connected and wet" width="1181" height="1181" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Pipes board with all pieces connected and bright" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The source is a T-piece. Whichever way it turns, three of its four sides are open, so start by pointing them at the neighbours that have pipe to receive them.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Turned, the source now reaches left, right and down. Those three pieces have to accept the water on the side facing the source.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Spin each neighbour until its opening meets the source. The water runs into them and shows the next set of pieces to fix.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Keep following the wet edge outward. A dead end piece (the round cap) just needs to face the water; a corner needs both its openings to meet something.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Every piece wet, every opening met. No spills.</span></figcaption></figure>
+    <p>The source is the only piece you know is wet. Turn it so its openings point at neighbors that can accept water, then follow the water: each newly wet piece tells you which way the next one has to face.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="The Pipes board with the source piece ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-ring" x="602.5" y="601.5" width="259.2" height="259.2" rx="16"/></svg></div><div class="f"><picture><source srcset="img/02-source.webp" type="image/webp"><img src="img/02-source.png" alt="The Pipes board with the source turned and its three neighbors outlined" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="319.2" y="601.5" width="259.2" height="259.2" rx="16"/><rect class="mk-cand" x="885.8" y="601.5" width="259.2" height="259.2" rx="16"/><rect class="mk-cand" x="602.5" y="884.8" width="259.2" height="259.2" rx="16"/></svg></div><div class="f"><picture><source srcset="img/03-near.webp" type="image/webp"><img src="img/03-near.png" alt="The Pipes board with the source and its three neighbors connected and wet" width="1181" height="1181" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/04-more.webp" type="image/webp"><img src="img/04-more.png" alt="The Pipes board with about half the pieces connected and wet" width="1181" height="1181" loading="lazy"></picture></div><div class="f"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Pipes board with all pieces connected and bright" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The source is a T-piece. Whichever way it turns, three of its four sides are open, so start by pointing them at the neighbors that have pipe to receive them.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Turned, the source now reaches left, right and down. Those three pieces have to accept the water on the side facing the source.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Spin each neighbor until its opening meets the source. The water runs into them and shows the next set of pieces to fix.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Keep following the wet edge outward. A dead end piece (the round cap) just needs to face the water; a corner needs both its openings to meet something.</span><span class="c" data-i="4" hidden><span class="step">5.</span>Every piece wet, every opening met. No spills.</span></figcaption></figure>
   </div>
 </section>
 <section id="questions">
@@ -88,7 +96,7 @@
     <h3>Can a piece be left dry?</h3>
     <p>No. Every piece on the board belongs to the network. If one stays dark at the end, something near it is still turned wrong.</p>
     <h3>What counts as a leak?</h3>
-    <p>An opening that points at the board's edge or at a neighbour with no opening to meet it. The board is finished only when every opening is met by another.</p>
+    <p>An opening that points at the board's edge or at a neighbor with no opening to meet it. The board is finished only when every opening is met by another.</p>
   </div>
 </section>
 </article>

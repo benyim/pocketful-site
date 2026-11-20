@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonogram Glue Technique: A Filled Square at the Edge | Pocketful</title>
+<meta name="description" content="The glue technique: a filled square close to the edge of a nonogram line must belong to the first run, so the run extends from it, and the square beyond gets crossed. Learn it on a real Picross board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/nonogram/glue/">
+<meta property="og:title" content="Glue: when a filled square near the edge drags its run along">
+<meta property="og:description" content="One filled square touching the wall. The first run has nowhere to go but along it.">
+<meta property="og:image" content="https://playpocketful.com/guides/nonogram/glue/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/nonogram/glue/#article",
+      "headline": "Glue: when a filled square near the edge drags its run along",
+      "description": "The glue technique: a filled square close to the edge of a nonogram line must belong to the first run, so the run extends from it, and the square beyond gets crossed. Learn it on a real Picross board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/nonogram/glue/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/nonogram/glue/",
+      "about": {"@type": "Thing", "name": "Nonogram"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Nonograms", "item": "https://playpocketful.com/guides/nonogram/"},
+        {"@type": "ListItem", "position": 4, "name": "Glue", "item": "https://playpocketful.com/guides/nonogram/glue/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/nonogram.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Nonograms &middot; Techniques</div>
+      <h1>Glue.</h1>
+    </div>
+  </div>
+  <p class="lede">A filled square near an edge is glued to it: no run can get between the square and the wall, so the first run must cover the square, and it has only one way to stretch. Shown on a real board from the app.</p>
+  <p class="meta">About 4 minutes &middot; Third technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What glue is.</h2>
+    <div class="rule">If a filled square sits closer to an edge than the length of the line's first run, the first run covers it. Fill every square between that square and where the run must at least reach; if the square touches the edge, cross the square just past the run.</div>
+    <p>The name says it: the filled square is stuck to the wall, and the run has to grow out of it. It is the overlap again, in the special case where one end of a run's range is pinned by the edge, and it comes up constantly because the columns keep dropping filled squares into the ends of rows.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A Nonogram board from Pocketful with row 6 tinted and its first square, which is filled, circled" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="688.5" width="875.0" height="76.7" rx="14"/><circle class="mk-src" cx="284.4" cy="726.9" r="35.5"/></svg></div><figcaption>Medium level 94 in Pocketful, four moves in. Row 6 reads 2 3, and column 1's overlap has just filled its first square.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find it.</h2>
+    <p>Scan the ends of every line for a filled square within reach of the first or last run. Count the run's length from that square away from the edge, fill up to there, and if the square touches the edge, cross the next one.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Row 6 tinted with its first square circled" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="688.5" width="875.0" height="76.7" rx="14"/><circle class="mk-src" cx="284.4" cy="726.9" r="35.5"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Row 6 with square 2 ringed and square 3 crossed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="688.5" width="875.0" height="76.7" rx="14"/><rect class="mk-ring" x="340.7" y="694.5" width="64.7" height="64.7" rx="16"/><line class="mk-x" x1="441.3" y1="706.4" x2="482.2" y2="747.3"/><line class="mk-x" x1="482.2" y1="706.4" x2="441.3" y2="747.3"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board with the second square of row 6 filled and the third crossed" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Row 6 starts with a filled square, right against the left wall. The first run is a 2. Nothing can sit between the square and the wall, so the 2 covers the square.</span><span class="c" data-i="1" hidden><span class="step">2.</span>A run of 2 that includes square 1 is squares 1 and 2, full stop. So square 2 fills, and the run is complete, which means square 3 is the gap after it: cross it.</span><span class="c" data-i="2" hidden><span class="step">3.</span>One fill, one cross. The 3 is still loose somewhere in squares 4 to 10, and the columns will pin it later.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>Runs appear in clue order. For a filled square to belong to the second run, the first run would need room between the square and the edge: its full length plus a gap. If the square is closer to the edge than the first run is long, that room does not exist. So the first run owns the square, and a run that owns a square near a wall can only extend away from the wall.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting it faster.</h2>
+    <ul><li><b>Check the ends after every column move.</b> Glue is almost always triggered by the other direction: a column overlap lands a square in the first or last cell of a row.</li><li><b>It works from both edges.</b> A filled square near the right end belongs to the last run, by the same argument in mirror.</li><li><b>Distance less than the run.</b> The test is strict: a square two in from the edge is glued to a run of 3 but not to a run of 2.</li><li><b>Remember the cross.</b> When the run ends up flush against the wall, the square past it is a gap. New players fill the run and forget the cross, and the cross is often what the column needed.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Does the filled square have to touch the edge?</h3>
+    <p>No. It only has to be closer to the edge than the first run is long. A square in position 2 with a first run of 3 is glued: the run covers squares 2 and 3 for certain, and square 1 stays open.</p>
+    <h3>What if the first run is a 1?</h3>
+    <p>Then a filled square at the edge is the whole run, and the only deduction is the cross after it. Still worth making.</p>
+    <h3>How is glue different from the overlap?</h3>
+    <p>It is the overlap with one extreme fixed by the wall. You could get the same answer by pushing the runs left and right; glue is the shortcut for the case where you do not need to.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/nonogram/techniques/">Nonogram techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/nonogram/simple-spaces/">&larr; Simple spaces</a><a class="pill" href="/guides/nonogram/punctuation/">Punctuation &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Medium level 94 in Pocketful. Play the opening overlaps, and when column 1 fills row 6's first square, the glue is waiting.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

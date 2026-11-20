@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://playpocketful.com/guides/sudoku/img/og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-<link rel="stylesheet" href="/guides/guide.css?v=6">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
 
 <header>
   <div class="wrap nav">
-    <a class="name" href="/">Pocketful</a>
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
     <span class="spacer"></span>
     <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
   </div>
@@ -56,11 +57,18 @@
 
 <article>
 <div class="wrap lede-block">
-  <div class="kicker">Guides &middot; Sudoku</div>
-  <h1>How to play Sudoku.</h1>
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku</div>
+      <h1>How to play Sudoku.</h1>
+    </div>
+  </div>
   <p class="lede">One rule, one way of reading the grid, and two habits that solve every beginner board. Every picture here is a real board from the app: the first one you get.</p>
   <p class="meta">About 6 minutes &middot; No experience needed</p>
 </div>
+<div class="wrap demo"><div class="frame"><video autoplay muted loop playsinline preload="metadata" poster="/demos/sudoku.jpg" src="/demos/sudoku.mp4" aria-label="Sudoku being solved in Pocketful"></video></div><p class="cap">An Easy board in the app, played move by move.</p></div>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".demo video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 <section>
   <div class="wrap">
     <h2>The board.</h2>
@@ -111,7 +119,7 @@
   <div class="wrap">
     <h2>Notes, for when a square could be two things.</h2>
     <p>Sometimes a square has two or three digits that could still fit. Rather than hold that in your head, tap the pencil and write them in as small candidate digits. When one of them turns up elsewhere in the row, column or box, cross it off. When a square is down to one candidate, it is solved.</p>
-    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-09-notes.webp" type="image/webp"><img src="img/phone-09-notes.png" alt="The Pocketful Sudoku screen in notes mode, with the candidate digits 2, 3 and 7 pencilled into one square" width="800" height="1260" loading="lazy"></picture></div><figcaption>Notes on. This square could be a 2, 3 or 7, so all three are pencilled in. Placing a digit nearby will clear the candidates it rules out.</figcaption></figure>
+    <figure class="fig phone"><div class="frame"><picture><source srcset="img/phone-09-notes.webp" type="image/webp"><img src="img/phone-09-notes.png" alt="The Pocketful Sudoku screen in notes mode, with the candidate digits 2, 3 and 7 penciled into one square" width="800" height="1260" loading="lazy"></picture></div><figcaption>Notes on. This square could be a 2, 3 or 7, so all three are penciled in. Placing a digit nearby will clear the candidates it rules out.</figcaption></figure>
   </div>
 </section>
 <section>
@@ -120,6 +128,13 @@
     <p>Keep going with the two habits until every square is filled. The board checks itself against the rule, so when the last digit goes in, you will know.</p>
     <figure class="fig"><div class="frame"><picture><source srcset="img/10-solved.webp" type="image/webp"><img src="img/10-solved.png" alt="The completed Sudoku board, every row, column and box holding 1 to 9 once" width="1181" height="1181" loading="lazy"></picture></div><figcaption>The finished board. Every row, column and box holds 1 to 9 exactly once.</figcaption></figure>
     <p class="soft">Starter and Easy boards never need more than what is on this page. Medium boards start to ask for notes. Harder boards use patterns with their own names, and those get their own guides.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Go further: the techniques.</h2>
+    <p>Beyond Medium, boards start asking for named moves: pointing pairs, naked pairs, the X-Wing. Each has its own guide on a real board from the app, in the order you will need them.</p>
+    <div class="ladder"><a href="/guides/sudoku/techniques/"><b>Sudoku strategies, easiest first</b><span>The whole ladder, and how to solve a hard board without guessing.</span></a><a href="/guides/sudoku/naked-singles/"><b>1. Naked singles</b><span>A square with one candidate left.</span></a><a href="/guides/sudoku/hidden-singles/"><b>2. Hidden singles</b><span>A digit with one place left in its row, column or box.</span></a><a href="/guides/sudoku/pointing-pairs/"><b>3. Pointing pairs</b><span>A digit stuck to one line inside a box clears that line.</span></a><a href="/guides/sudoku/naked-pairs/"><b>5. Naked pairs</b><span>Two squares, the same two candidates.</span></a><a href="/guides/sudoku/x-wing/"><b>8. X-Wing</b><span>A rectangle of candidates clears two columns.</span></a></div>
   </div>
 </section>
 <section id="questions">

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonogram Overlap Technique (Simple Boxes): The First Move | Pocketful</title>
+<meta name="description" content="The overlap, or simple boxes, is the first nonogram technique: push a run to the far left and the far right, and the squares it covers both times are certainly filled. Learn it on a real Picross board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/nonogram/simple-boxes/">
+<meta property="og:title" content="Simple boxes: the overlap that starts every nonogram">
+<meta property="og:description" content="Push each run left, push it right, and fill whatever it covered both times.">
+<meta property="og:image" content="https://playpocketful.com/guides/nonogram/simple-boxes/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/nonogram/simple-boxes/#article",
+      "headline": "Simple boxes: the overlap that starts every nonogram",
+      "description": "The overlap, or simple boxes, is the first nonogram technique: push a run to the far left and the far right, and the squares it covers both times are certainly filled. Learn it on a real Picross board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/nonogram/simple-boxes/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/nonogram/simple-boxes/",
+      "about": {"@type": "Thing", "name": "Nonogram"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Nonograms", "item": "https://playpocketful.com/guides/nonogram/"},
+        {"@type": "ListItem", "position": 4, "name": "Simple boxes", "item": "https://playpocketful.com/guides/nonogram/simple-boxes/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/nonogram.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Nonograms &middot; Techniques</div>
+      <h1>Simple boxes.</h1>
+    </div>
+  </div>
+  <p class="lede">The move that opens every Nonogram, Picross or Griddlers board. Slide a run as far left as it can go, then as far right, and any square it covered both times must be filled. Shown on a real board from the app.</p>
+  <p class="meta">About 4 minutes &middot; First technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What the overlap is.</h2>
+    <div class="rule">Place a line's runs as far left as they will go, then as far right. Any square a run covers in both placements is filled, because every legal placement of that run lies between the two.</div>
+    <p>A run of 4 in a line of 10 has seven possible positions, but the middle of the line is covered by all of them. That shared middle is the overlap. Longer runs and fuller lines have more of it, and a line whose runs add up to nearly its whole length gives away most of itself before you have placed anything.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="An empty 10 by 10 Nonogram board from Pocketful with the top row tinted" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="245.0" width="875.0" height="76.7" rx="14"/></svg></div><figcaption>Medium level 4 in Pocketful, untouched. The top row reads 4 2 1: three runs, with a gap of at least one between each.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find it.</h2>
+    <p>Add the clue's runs plus one gap between each pair. Subtract from the line length: that is the slack, how far the runs can slide. Any run longer than the slack has an overlap, and the overlap is the run's length minus the slack, in its middle.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top row with the three runs outlined in their leftmost positions" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="245.0" width="875.0" height="76.7" rx="14"/><rect class="mk-cand" x="252.0" y="251.0" width="330.8" height="64.7" rx="16"/><rect class="mk-cand" x="695.5" y="251.0" width="153.4" height="64.7" rx="16"/><rect class="mk-cand" x="961.6" y="251.0" width="64.7" height="64.7" rx="16"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top row with the three runs outlined in their rightmost positions" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="245.0" width="875.0" height="76.7" rx="14"/><rect class="mk-cand" x="340.7" y="251.0" width="330.8" height="64.7" rx="16"/><rect class="mk-cand" x="784.2" y="251.0" width="153.4" height="64.7" rx="16"/><rect class="mk-cand" x="1050.3" y="251.0" width="64.7" height="64.7" rx="16"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top row with the overlap squares of the first two runs ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="246.0" y="245.0" width="875.0" height="76.7" rx="14"/><rect class="mk-ring" x="340.7" y="251.0" width="242.1" height="64.7" rx="16"/><rect class="mk-ring" x="784.2" y="251.0" width="64.7" height="64.7" rx="16"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board with four squares of the top row filled" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>Pushed left, 4 2 1 takes squares 1 to 4, 6 and 7, and 9. That uses nine of the ten squares, so the slack is one.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Pushed right, everything shifts one square: 2 to 5, 7 and 8, and 10. Those are the only two positions each run can take, or anything between.</span><span class="c" data-i="2" hidden><span class="step">3.</span>The 4 covers squares 2, 3 and 4 either way. The 2 covers square 7 either way. The 1 slides clear of itself, so it gives nothing yet. Four squares are certain.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Fill them. No square outside the overlap is decided, and that is fine: these four will feed the columns through them, which is where the next moves come from.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>Every legal placement of a run sits somewhere between its leftmost and its rightmost position. A square covered by both extremes is covered by every placement in between, so whatever the line turns out to be, that square is inside the run. The reasoning never says where the run is, only where it cannot avoid being.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting it faster.</h2>
+    <ul><li><b>Start with the fullest lines.</b> Add each clue up. A line whose runs and gaps come within one or two of its length is almost entirely overlap.</li><li><b>A clue that adds up exactly is a free line.</b> No slack means every run is pinned, and the gaps between them are empty: fill and cross the whole line at once.</li><li><b>Long runs first.</b> A single run longer than half the line always has overlap, whatever else the clue says.</li><li><b>It works mid-solve too.</b> Once some squares are known, push the runs left and right around them. The overlap gets bigger as the line fills in; that is the same move, with more information.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Is overlap the same as simple boxes?</h3>
+    <p>Yes. Simple boxes is the older name from the Picross community; overlap describes what you are doing. Some guides also call the result the core of the run.</p>
+    <h3>What if a run gives no overlap?</h3>
+    <p>Then it is shorter than the slack and can sit entirely to one side or the other. Leave it. Shorter runs get placed later, once crosses from the other direction box them in.</p>
+    <h3>Does every Pocketful board start with an overlap?</h3>
+    <p>Nearly all of them. The generator only keeps boards that can be solved by line logic from a blank grid, and on a blank grid the overlap is the only logic there is. Find the line with the least slack and start there.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/nonogram/techniques/">Nonogram techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/nonogram/simple-spaces/">Simple spaces &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Medium level 4 in Pocketful. Open it, find the top row's overlap, then look for the next line with little slack.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

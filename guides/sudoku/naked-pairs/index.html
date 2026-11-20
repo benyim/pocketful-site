@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naked Pairs in Sudoku: Two Squares, Two Candidates | Pocketful</title>
+<meta name="description" content="A naked pair is two squares in the same row, column or box that show the same two candidates. Those two digits cannot go anywhere else in that unit. Learn to find and use naked pairs on a real Expert board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/sudoku/naked-pairs/">
+<meta property="og:title" content="Naked pairs: two squares that lock two digits">
+<meta property="og:description" content="Two squares showing 1 and 8. Between them they own both digits, and the rest of the column gives them up.">
+<meta property="og:image" content="https://playpocketful.com/guides/sudoku/naked-pairs/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/sudoku/naked-pairs/#article",
+      "headline": "Naked pairs: two squares that lock two digits",
+      "description": "A naked pair is two squares in the same row, column or box that show the same two candidates. Those two digits cannot go anywhere else in that unit. Learn to find and use naked pairs on a real Expert board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/sudoku/naked-pairs/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/sudoku/naked-pairs/",
+      "about": {"@type": "Thing", "name": "Sudoku"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Sudoku", "item": "https://playpocketful.com/guides/sudoku/"},
+        {"@type": "ListItem", "position": 4, "name": "Naked pairs", "item": "https://playpocketful.com/guides/sudoku/naked-pairs/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku &middot; Techniques</div>
+      <h1>Naked pairs.</h1>
+    </div>
+  </div>
+  <p class="lede">The first subset technique, and the one that opens most Hard boards. Two squares in a unit that both show the same two candidates must take those two digits between them, so every other square in the unit loses both. Shown on a real Expert board.</p>
+  <p class="meta">About 5 minutes &middot; Fifth technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What a naked pair is.</h2>
+    <div class="rule">Two squares in the same row, column or box, each showing exactly the same two candidates. Those two digits can be removed from every other square in that unit.</div>
+    <p>It is naked because you can see it: both squares show just those two digits. Which square takes which is unknown, and does not matter. What matters is that the pair has claimed both digits, and nothing else in the unit can have them.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A Sudoku board from Pocketful with column 9 tinted and two squares showing the candidates 1 and 8 ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="1037.1" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-ring" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-ring" x="1043.1" y="665.4" width="101.9" height="101.9" rx="16"/></svg></div><figcaption>Expert level 55 in Pocketful, five moves in, with every candidate penciled into column 9. Two squares in the column show only 1 and 8.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find one.</h2>
+    <p>Pencil the candidates into a unit. Look for two squares showing the same two digits and nothing else. Then cross those two digits off every other square in the unit, and check whether any of those squares became a single.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 9 tinted with its two squares showing 1 and 8 ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="1037.1" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-ring" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-ring" x="1043.1" y="665.4" width="101.9" height="101.9" rx="16"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 9 tinted with the penciled 1 and 8 in row 4 and the penciled 1 in row 8 crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="1037.1" y="30.0" width="113.9" height="1121.0" rx="14"/><line class="mk-dot-x" x1="1040.8" y1="411.3" x2="1063.4" y2="434.0"/><line class="mk-dot-x" x1="1063.4" y1="411.3" x2="1040.8" y2="434.0"/><line class="mk-dot-x" x1="1082.7" y1="495.2" x2="1105.4" y2="517.9"/><line class="mk-dot-x" x1="1105.4" y1="495.2" x2="1082.7" y2="517.9"/><line class="mk-dot-x" x1="1040.8" y1="914.9" x2="1063.4" y2="937.5"/><line class="mk-dot-x" x1="1063.4" y1="914.9" x2="1040.8" y2="937.5"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Row 8 tinted with its remaining square for a 1 ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="30.0" y="911.2" width="1121.0" height="113.9" rx="14"/><rect class="mk-ring" x="917.2" y="917.2" width="101.9" height="101.9" rx="16"/><line class="mk-dot-x" x1="1040.8" y1="914.9" x2="1063.4" y2="937.5"/><line class="mk-dot-x" x1="1063.4" y1="914.9" x2="1040.8" y2="937.5"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board after placing the 1 in row 8" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>In column 9, the square in row 1 and the square in row 6 both show exactly 1 and 8. One of them is the 1 and the other is the 8.</span><span class="c" data-i="1" hidden><span class="step">2.</span>So no other square in the column can be a 1 or an 8. The row-4 square loses both; the row-8 square loses its 1.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Row 8 needed a 1 and had two squares for it. One has just lost the 1, so the other is a hidden single.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Place the 1. The pair stays unresolved for now; it did its job by narrowing the row.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>Each of the two squares must take one of the two digits, because they have no other candidates. They cannot both take the same digit, because they share a unit. So between them they use both digits, exactly once each. The unit holds each digit once, which leaves none for the other squares.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting them faster.</h2>
+    <ul><li><b>Pencil full candidates in the units that are stuck.</b> Naked pairs are invisible without notes and obvious with them: two squares with the same two small digits.</li><li><b>Scan for two-candidate squares first.</b> Any square showing exactly two digits is half of a possible pair. Look along its row, column and box for a twin.</li><li><b>A pair can serve two units.</b> If the two squares share a row and a box, the digits come out of both. Check each.</li><li><b>Then look for the single.</b> Removing candidates is only useful when it strands a digit or a square. After every pair, re-check the unit for naked and hidden singles.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Does it matter which square gets which digit?</h3>
+    <p>No. The technique never decides that. It only says the pair owns both digits, so the removal is safe whichever way round they end up.</p>
+    <h3>What if a third square also shows those two digits?</h3>
+    <p>Then the board has an error, because three squares in one unit cannot share two digits. On a correct board, a naked pair is always exactly two squares.</p>
+    <h3>Which Pocketful boards need naked pairs?</h3>
+    <p>Hard boards sometimes, Expert boards nearly always. The Expert tier is generated so that every board needs at least pairs or triples, so notes are not optional there.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/sudoku/techniques/">Sudoku techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/sudoku/box-line-reduction/">&larr; Box-line reduction</a><a class="pill" href="/guides/sudoku/naked-triples/">Naked triples &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Expert level 55 in Pocketful. Find the five singles the blue digits show, pencil column 9, and the pair is waiting.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

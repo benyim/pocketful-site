@@ -30,8 +30,9 @@ a { color: inherit; }
 
 /* ---- Header, same as the front page ---- */
 header { border-bottom: 1px solid var(--hairline); background: var(--page); }
-.nav { display: flex; align-items: baseline; gap: 14px; padding-block: 22px; }
-.nav .name { font-weight: 900; font-size: 1.3rem; letter-spacing: -0.01em; text-decoration: none; }
+.nav { display: flex; align-items: center; gap: 14px; padding-block: 22px; }
+.nav .name { font-weight: 900; font-size: 1.3rem; letter-spacing: -0.01em; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+.nav .appicon { width: 30px; height: 30px; border-radius: 24%; box-shadow: 0 1px 3px rgba(33,33,56,0.18); }
 .nav .spacer { flex: 1; }
 .nav a.cta {
   text-decoration: none; font-weight: 800; font-size: 0.78rem;
@@ -118,9 +119,9 @@ article li b { font-weight: 900; }
 .cta-block p { color: var(--ink-soft); font-weight: 600; font-size: 1.08rem; max-width: 46ch; margin: 16px auto 0; }
 .applink {
   display: inline-block; margin-top: 28px;
-  background: var(--accent-pastel); color: var(--ink);
+  background: var(--ink); color: #fff;
   font-weight: 800; font-size: 1rem; text-decoration: none;
-  padding: 14px 28px; border-radius: 15px;
+  padding: 14px 28px; border-radius: 999px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.15);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -159,3 +160,42 @@ article h3 + p { margin-top: 8px; }
 .nextlink p { font-weight: 800; font-size: 1.12rem; }
 .nextlink a { color: var(--accent); text-decoration: none; }
 .nextlink a:hover { text-decoration: underline; }
+
+/* Technique ladder: which series a page belongs to, and the rung either side (black pills, like the
+   site's other calls to action) */
+.series { padding-block: 0 56px; }
+.series-hub { font-weight: 800; font-size: 1.12rem; }
+.series-hub a { color: var(--accent); text-decoration: none; }
+.series-hub a:hover { text-decoration: underline; }
+.series-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.pill {
+  display: inline-block; padding: 9px 16px; border-radius: 999px;
+  background: var(--ink); color: #fff; font-weight: 800; font-size: 0.9rem; text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.pill:hover { opacity: 0.82; }
+.pill:active { transform: scale(0.96); }
+/* Candidate marks: a small ring round one pencilled digit inside a cell */
+.mk-dot { fill: none; stroke: var(--accent); stroke-width: 6; }
+.mk-dot-x { stroke: #e0245e; stroke-width: 7; stroke-linecap: round; opacity: 0.85; }
+/* A two-row list of technique pages on the hub */
+.ladder { margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+.ladder a { display: block; padding: 16px 0; border-top: 1px solid var(--hairline); text-decoration: none; }
+.ladder a b { display: block; font-size: 1.08rem; font-weight: 900; }
+.ladder a span { display: block; margin-top: 2px; color: var(--ink-soft); font-weight: 600; font-size: 0.94rem; }
+.ladder a:hover b { color: var(--accent); }
+@media (max-width: 760px) { .ladder { grid-template-columns: 1fr; } }
+
+/* ---- Demo clip: the game played in the app, under the lede (2026-11-07) ---- */
+.demo { padding-bottom: 12px; }
+.demo .frame { width: min(420px, 100%); }   /* the board and nothing else: no card round it */
+.demo video { display: block; width: 100%; height: auto; }
+.demo .cap { margin-top: 12px; color: var(--ink-faint); font-weight: 700; font-size: 0.9rem; }
+
+/* ---- The game's app tile beside the guide's title (2026-11-08) ---- */
+.titlerow { display: flex; align-items: center; gap: 26px; }
+.titlerow .gameicon { width: 104px; height: 104px; border-radius: 23%; flex: none; }
+@media (max-width: 760px) {
+  .titlerow { gap: 16px; }
+  .titlerow .gameicon { width: 62px; height: 62px; border-radius: 22%; }
+}

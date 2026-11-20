@@ -14,8 +14,8 @@
 <style>
   /* Palette lifted from the app's Theme.swift (the current CLASSIC look):
      accent 0/0.52/1.0, cardInk 0.13/0.13/0.22, accentPastel 0.64/0.81/0.99,
-     sunshine and the daily pending wash. Every coloured surface in the app
-     is a pastel carrying dark ink; the solid colour slabs live only in the
+     sunshine and the daily pending wash. Every colored surface in the app
+     is a pastel carrying dark ink; the solid color slabs live only in the
      small floating tiles. */
   :root {
     --ink: #212138;
@@ -146,7 +146,7 @@
      it, so it reads as belonging to that game rather than to the page. */
   /* --tint is the wash that game's own board sits on in the app, sampled
      from the screenshot and copied off the card on open, so the popover
-     arrives in the colour of the game you tapped. */
+     arrives in the color of the game you tapped. */
   .gpop {
     position: absolute; z-index: 30; width: 320px; max-width: 100%;
     background: var(--tint, #fff); border: 1px solid var(--hairline);
@@ -158,11 +158,11 @@
   }
   .gpop.open { opacity: 1; transform: translateY(0); }
   /* Padded equally on both sides so the close button can't pull the
-     centred title off-centre. */
+     centered title off-center. */
   .gpop h3 { font-size: 1.25rem; text-align: center; padding: 0 30px; }
   /* Capped both ways: Peeks' board is portrait and would otherwise make the
      popover twice the height of everyone else's. */
-  /* No border: the board's own wash and the card's are the same colour, so
+  /* No border: the board's own wash and the card's are the same color, so
      the puzzle floats free instead of sitting in a box. */
   .gpop-board {
     display: block; width: auto; height: auto;
@@ -299,7 +299,7 @@
     color: var(--ink-soft); font-weight: 600; font-size: 1.1rem;
     margin-top: 14px; max-width: 30ch;
   }
-  /* Premium's CTA follows the same rule as every coloured surface in the
+  /* Premium's CTA follows the same rule as every colored surface in the
      app: a pastel (sunshine) carrying dark ink, never a saturated slab. */
   .cta.gold {
     display: inline-block; margin-top: 26px;
@@ -340,7 +340,7 @@
   @media (prefers-reduced-motion: reduce) {
     .crownchip { animation: none; }
   }
-  /* Stacked and centred, there is no gutter to hang out into, so it tucks
+  /* Stacked and centered, there is no gutter to hang out into, so it tucks
      back over the badge instead of off the edge. */
   @media (max-width: 900px) {
     /* Extra headroom so the chip clears the band's top edge, which clips. */
@@ -402,7 +402,7 @@
     .twists .copy p { margin-left: auto; margin-right: auto; }
     /* Top padding stays deep: it is the crown chip's headroom. */
     .premium { padding: 92px 0 62px; }
-    /* Shot on top, promises under it, all centred with the rest. */
+    /* Shot on top, promises under it, all centered with the rest. */
     .feel { padding: 56px 0 62px; }
     .feelrow { grid-template-columns: 1fr; gap: 30px; text-align: center; }
     .feelcopy > p { margin-left: auto; margin-right: auto; }
@@ -566,7 +566,7 @@
   <div class="wrap prow">
     <div class="pcopy">
       <!-- The app's own premium mark (Theme.swift CrownShape), same seven
-           points, and the same trick of stroking the fill colour over the
+           points, and the same trick of stroking the fill color over the
            fill so every spike comes out rounded. -->
       <span class="crownchip" aria-hidden="true">
         <svg viewBox="-13 -13 126 126">
@@ -672,7 +672,7 @@
     card.setAttribute('aria-expanded', 'true');
     title.textContent = card.querySelector('.gname').textContent;
     rules.textContent = card.querySelector('.grules').textContent;
-    // Wear the game's own board colour.
+    // Wear the game's own board color.
     pop.style.setProperty('--tint', getComputedStyle(card).getPropertyValue('--tint').trim());
     board.src = card.dataset.board;
     board.alt = 'A ' + title.textContent + ' board in Pocketful';

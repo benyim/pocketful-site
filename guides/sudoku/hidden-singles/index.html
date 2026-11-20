@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden Singles in Sudoku: Find Where a Digit Must Go | Pocketful</title>
+<meta name="description" content="A hidden single is a digit with only one square left in its row, column or box. Learn to find them by asking where a digit can go instead of what a square can hold, on real boards from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/sudoku/hidden-singles/">
+<meta property="og:title" content="Hidden singles: where a digit has one place left">
+<meta property="og:description" content="Turn the question round: not what fits here, but where can the 7 go?">
+<meta property="og:image" content="https://playpocketful.com/guides/sudoku/hidden-singles/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/sudoku/hidden-singles/#article",
+      "headline": "Hidden singles: where a digit has one place left",
+      "description": "A hidden single is a digit with only one square left in its row, column or box. Learn to find them by asking where a digit can go instead of what a square can hold, on real boards from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/sudoku/hidden-singles/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/sudoku/hidden-singles/",
+      "about": {"@type": "Thing", "name": "Sudoku"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Sudoku", "item": "https://playpocketful.com/guides/sudoku/"},
+        {"@type": "ListItem", "position": 4, "name": "Hidden singles", "item": "https://playpocketful.com/guides/sudoku/hidden-singles/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku &middot; Techniques</div>
+      <h1>Hidden singles.</h1>
+    </div>
+  </div>
+  <p class="lede">The second move every Sudoku player learns. Instead of asking what a square can hold, ask where a digit can go. When a row, column or box has only one spot left for it, that is a hidden single.</p>
+  <p class="meta">About 4 minutes &middot; Second technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What a hidden single is.</h2>
+    <div class="rule">A hidden single is a digit that has exactly one possible square left inside a row, a column or a box, even though that square may have other candidates too.</div>
+    <p>It is called hidden because the square itself does not give it away. Look at the square alone and it might take three or four digits. Look at the whole row and you find that one of those digits has nowhere else to go. The row needs the digit somewhere, so it goes there.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-board.webp" type="image/webp"><img src="img/01-board.png" alt="A Sudoku board from Pocketful with the five empty squares of the top row outlined" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="287.8" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="539.6" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="791.3" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="917.2" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/></svg></div><figcaption>Medium level 7 in Pocketful. The top row has five empty squares, outlined here. One of them must take a 7.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find one.</h2>
+    <p>Pick a row, column or box and a digit it does not have yet. Go along its empty squares and ask, for each one, whether that digit is blocked by the square's own column, row or box. Cross off the blocked squares. If one square is left, the digit goes there.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/02-row.webp" type="image/webp"><img src="img/02-row.png" alt="The top row highlighted, with its five empty squares outlined" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-cand" x="287.8" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="539.6" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="791.3" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="917.2" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="1043.1" y="36.0" width="101.9" height="101.9" rx="16"/></svg></div><div class="f"><picture><source srcset="img/02-row.webp" type="image/webp"><img src="img/02-row.png" alt="The top row with four blocking 7s circled, four squares crossed out and the one remaining square ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><circle class="mk-src" cx="86.9" cy="212.8" r="50.4"/><circle class="mk-src" cx="590.5" cy="590.5" r="50.4"/><circle class="mk-src" cx="968.2" cy="464.6" r="50.4"/><circle class="mk-src" cx="1094.1" cy="842.3" r="50.4"/><line class="mk-x" x1="309.8" y1="58.0" x2="367.7" y2="115.9"/><line class="mk-x" x1="367.7" y1="58.0" x2="309.8" y2="115.9"/><line class="mk-x" x1="561.5" y1="58.0" x2="619.5" y2="115.9"/><line class="mk-x" x1="619.5" y1="58.0" x2="561.5" y2="115.9"/><line class="mk-x" x1="939.2" y1="58.0" x2="997.1" y2="115.9"/><line class="mk-x" x1="997.1" y1="58.0" x2="939.2" y2="115.9"/><line class="mk-x" x1="1065.1" y1="58.0" x2="1123.0" y2="115.9"/><line class="mk-x" x1="1123.0" y1="58.0" x2="1065.1" y2="115.9"/><rect class="mk-ring" x="791.3" y="36.0" width="101.9" height="101.9" rx="16"/></svg></div><div class="f"><picture><source srcset="img/03-placed.webp" type="image/webp"><img src="img/03-placed.png" alt="The board after placing the 7 in the top row" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The top row is missing a 7, and it has five empty squares. So the 7 is in one of these five.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Four of them are blocked. The third square shares a box with a 7. The fifth, eighth and ninth each share a column with one. Only the seventh square is clear.</span><span class="c" data-i="2" hidden><span class="step">3.</span>So the 7 goes in the seventh square. It had other candidates, but the row needed a 7 and this was the only place for it.</span></figcaption></figure>
+    <p class="soft">The habit to build: when a square has several candidates, stop looking at the square. Look along its lines for a digit that has run out of room.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>Every row, column and box must end up holding each digit exactly once. So if a row is missing a 7, that 7 has to land in one of its empty squares. Rule out the squares where a 7 is impossible, and whatever single square remains is forced, however many other candidates it was showing.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting them faster.</h2>
+    <ul><li><b>Count the digit.</b> Pick a digit that already appears six or seven times on the board. The remaining copies have very few places left, and the lines they belong to are where hidden singles hide.</li><li><b>Scan boxes, not just rows.</b> A box is the easiest unit to check: its nine squares sit together, and the digits in the three rows and three columns through it do all the blocking.</li><li><b>Use the keypad counts.</b> In Pocketful the small number under each key says how many of that digit are still to be placed. A digit on 1 or 2 is a hidden single waiting to be found.</li><li><b>Alternate.</b> Naked singles when a square looks nearly done, hidden singles when a digit looks nearly done. Between them they solve every Starter and Easy board, and most of a Medium one.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>Why is it called hidden?</h3>
+    <p>Because the square does not show it. A naked single is a square with one candidate, visible on its own. A hidden single is a square that still shows several candidates, and only the row, column or box reveals which one is forced.</p>
+    <h3>Do hidden singles need pencil marks?</h3>
+    <p>No, and they are often faster without. Pick a digit and sweep the board for it. Notes become useful later, when a line has two or three empty squares that could all take the digit and you want to remember what you have ruled out.</p>
+    <h3>What if two digits are both hidden singles in the same square?</h3>
+    <p>That cannot happen on a valid board. A square takes one digit, so if two different digits each had only that square left, the puzzle would have no solution. If you see it, a digit has been placed wrongly somewhere earlier.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/sudoku/techniques/">Sudoku techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/sudoku/naked-singles/">&larr; Naked singles</a><a class="pill" href="/guides/sudoku/pointing-pairs/">Pointing pairs &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Medium level 7 in Pocketful. Open it and find the 7 in the top row, then look for the next one: the whole board is hidden singles.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>

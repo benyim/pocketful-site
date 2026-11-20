@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pointing Pairs in Sudoku: Locked Candidates Explained | Pocketful</title>
+<meta name="description" content="A pointing pair is a digit whose only places inside a box sit on one row or column, which rules it out of the rest of that line. Learn the locked candidates technique on a real Hard board from the Pocketful app.">
+<link rel="canonical" href="https://playpocketful.com/guides/sudoku/pointing-pairs/">
+<meta property="og:title" content="Pointing pairs: when a box pins a digit to one line">
+<meta property="og:description" content="Two squares in a box, one line between them, and a whole row or column cleared.">
+<meta property="og:image" content="https://playpocketful.com/guides/sudoku/pointing-pairs/img/og.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=9">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
+<link rel="stylesheet" href="/guides/guide.css?v=11">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://playpocketful.com/guides/sudoku/pointing-pairs/#article",
+      "headline": "Pointing pairs: when a box pins a digit to one line",
+      "description": "A pointing pair is a digit whose only places inside a box sit on one row or column, which rules it out of the rest of that line. Learn the locked candidates technique on a real Hard board from the Pocketful app.",
+      "image": "https://playpocketful.com/guides/sudoku/pointing-pairs/img/og.png",
+      "author": {"@type": "Person", "name": "Ben Yim"},
+      "publisher": {"@type": "Organization", "name": "Pocketful", "url": "https://playpocketful.com/", "logo": {"@type": "ImageObject", "url": "https://playpocketful.com/apple-touch-icon.png"}},
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "mainEntityOfPage": "https://playpocketful.com/guides/sudoku/pointing-pairs/",
+      "about": {"@type": "Thing", "name": "Sudoku"},
+      "isPartOf": {"@type": "WebSite", "name": "Pocketful", "url": "https://playpocketful.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pocketful", "item": "https://playpocketful.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://playpocketful.com/guides/"},
+        {"@type": "ListItem", "position": 3, "name": "How to play Sudoku", "item": "https://playpocketful.com/guides/sudoku/"},
+        {"@type": "ListItem", "position": 4, "name": "Pointing pairs", "item": "https://playpocketful.com/guides/sudoku/pointing-pairs/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="name" href="/"><img class="appicon" src="/app-icon.png?v=1" alt="" aria-hidden="true">Pocketful</a>
+    <span class="spacer"></span>
+    <a class="cta" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Get the app</a>
+  </div>
+</header>
+
+<article>
+<div class="wrap lede-block">
+  <div class="titlerow">
+    <img class="gameicon" src="/icons/sudoku.png?v=9" alt="" aria-hidden="true">
+    <div>
+      <div class="kicker">Guides &middot; Sudoku &middot; Techniques</div>
+      <h1>Pointing pairs.</h1>
+    </div>
+  </div>
+  <p class="lede">The first technique that removes candidates instead of placing a digit. When a box can only take a digit along one row or column, that digit is locked to the line, and the rest of the line loses it. Shown on a real Hard board.</p>
+  <p class="meta">About 5 minutes &middot; Third technique</p>
+</div>
+<section>
+  <div class="wrap">
+    <h2>What a pointing pair is.</h2>
+    <div class="rule">If every square in a box that can still take a digit lies on the same row (or column), then the digit must go on that row inside the box, so it cannot go anywhere else on that row.</div>
+    <p>It is called a pointing pair because the two candidate squares point along the line, out of the box. With three squares in a line it is a pointing triple; the logic is identical. Both belong to a family often labeled <b>locked candidates</b>: the digit is locked into one part of a box.</p>
+    <figure class="fig"><div class="frame"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="A Sudoku board from Pocketful with the top-right box tinted, two penciled 3s outlined and a given 3 circled below them" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="785.3" y="30.0" width="365.7" height="365.7" rx="14"/><rect class="mk-cand" x="917.2" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="917.2" y="287.8" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="1094.1" cy="464.6" r="50.4"/></svg></div><figcaption>Hard level 396 in Pocketful, three moves in. The penciled 3s are the squares still open to a 3 in the top-right box and in column 8.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How to find one.</h2>
+    <p>Take a box and a digit it is missing. Mark the box's squares that could take it. If they all share a row or a column, follow that line out of the box and cross the digit off every other square on it.</p>
+    <figure class="fig steps"><div class="frame"><div class="frames"><div class="f on"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="The top-right box tinted, its two possible squares for a 3 outlined, and the blocking 3 in column 9 circled" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="785.3" y="30.0" width="365.7" height="365.7" rx="14"/><rect class="mk-cand" x="917.2" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-cand" x="917.2" y="287.8" width="101.9" height="101.9" rx="16"/><circle class="mk-src" cx="1094.1" cy="464.6" r="50.4"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Column 8 tinted, the two locked squares ringed and two penciled 3s lower in the column crossed out" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="911.2" y="30.0" width="113.9" height="1121.0" rx="14"/><rect class="mk-ring" x="917.2" y="36.0" width="101.9" height="101.9" rx="16"/><rect class="mk-ring" x="917.2" y="287.8" width="101.9" height="101.9" rx="16"/><line class="mk-x" x1="939.2" y1="939.2" x2="997.1" y2="997.1"/><line class="mk-x" x1="997.1" y1="939.2" x2="939.2" y2="997.1"/><line class="mk-x" x1="939.2" y1="1065.1" x2="997.1" y2="1123.0"/><line class="mk-x" x1="997.1" y1="1065.1" x2="939.2" y2="1123.0"/></svg></div><div class="f"><picture><source srcset="img/01-before.webp" type="image/webp"><img src="img/01-before.png" alt="Row 8 tinted with its single remaining square for a 3 ringed" width="1181" height="1181" loading="lazy"></picture><svg viewBox="0 0 1181 1181" aria-hidden="true"><defs><marker id="mk-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-head"/></marker></defs><rect class="mk-band" x="30.0" y="911.2" width="1121.0" height="113.9" rx="14"/><rect class="mk-ring" x="791.3" y="917.2" width="101.9" height="101.9" rx="16"/><line class="mk-x" x1="939.2" y1="939.2" x2="997.1" y2="997.1"/><line class="mk-x" x1="997.1" y1="939.2" x2="939.2" y2="997.1"/></svg></div><div class="f"><picture><source srcset="img/02-after.webp" type="image/webp"><img src="img/02-after.png" alt="The board after placing the 3 in row 8" width="1181" height="1181" loading="lazy"></picture></div></div></div><div class="ctl"><button type="button" class="prev" aria-label="Previous step">&larr;</button><div class="dots"><i></i><i></i><i></i><i></i></div><button type="button" class="next" aria-label="Next step">&rarr;</button></div><figcaption><span class="c" data-i="0" hidden><span class="step">1.</span>The top-right box has no 3. Its two right-hand squares cannot take one, because column 9 already has a 3 in row 4. That leaves the two penciled squares, and both are in column 8.</span><span class="c" data-i="1" hidden><span class="step">2.</span>Whichever of the two it turns out to be, the box's 3 sits in column 8. The column gets exactly one 3, so the two penciled 3s further down are out.</span><span class="c" data-i="2" hidden><span class="step">3.</span>Row 8 could take its 3 in two squares. One of them has just been crossed out. The other is now a hidden single.</span><span class="c" data-i="3" hidden><span class="step">4.</span>Place the 3. The pointing pair placed nothing itself; it cleared the way for a single, which is what these techniques do.</span></figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Why it works.</h2>
+    <p>The box needs the digit somewhere, and all of its options lie on one line. So one of those squares will hold the digit, and that square is on the line. A line holds each digit once. Therefore every other square on the line, outside the box, cannot hold it. No square has been decided, but the board has fewer possibilities, and that is often enough to free a single.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Spotting them faster.</h2>
+    <ul><li><b>Work box by box, digit by digit.</b> A box with two or three empty squares in one row is the natural place to look.</li><li><b>Use the givens in neighboring boxes.</b> The digits in the two boxes beside yours are what push a digit onto one row; the two boxes above and below push it onto one column.</li><li><b>Pencil only the digit you are chasing.</b> Full notes make pointing pairs hard to see. In Pocketful, lock a digit on the keypad and tap it into the squares where it fits; the pattern shows itself.</li><li><b>Then look along the line.</b> The payoff is never in the box. It is wherever the cleared line meets a square that was waiting on that digit.</li></ul>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Common questions.</h2>
+    <h3>What is the difference between a pointing pair and box-line reduction?</h3>
+    <p>Direction. A pointing pair starts in a box and clears a line. Box-line reduction starts in a line and clears a box. Both are locked candidates, and both are worth learning as a pair; the next page covers the other one.</p>
+    <h3>Does a pointing pair place a digit?</h3>
+    <p>No. It only removes candidates. The digit gets placed later, by a naked or hidden single that the removal made possible, sometimes several moves on.</p>
+    <h3>Which Pocketful boards need pointing pairs?</h3>
+    <p>Medium boards occasionally, and Hard boards as a matter of course. The Hard tier is built so that every board needs at least locked candidates, which is why notes start to matter there.</p>
+  </div>
+</section>
+</article>
+<div class="wrap series"><p class="series-hub">Part of <a href="/guides/sudoku/techniques/">Sudoku techniques</a>.</p><div class="series-nav"><a class="pill" href="/guides/sudoku/hidden-singles/">&larr; Hidden singles</a><a class="pill" href="/guides/sudoku/box-line-reduction/">Box-line reduction &rarr;</a></div></div>
+
+<div class="cta-block">
+  <div class="wrap">
+    <h2>Practice it on a real board.</h2>
+    <p>The board on this page is Hard level 396 in Pocketful. The three blue digits are the first three singles; find them, then look for the 3s.</p>
+    <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span class="name">Pocketful</span>
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <span class="fine">&copy; 2026 Ben Yim</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.steps').forEach(function (fig) {
+      var frames = fig.querySelectorAll('.frames .f'), caps = fig.querySelectorAll('figcaption .c'),
+          dots = fig.querySelectorAll('.dots i'), i = 0;
+      function show(n) {
+        i = (n + frames.length) % frames.length;
+        frames.forEach(function (f, k) { f.classList.toggle('on', k === i); });
+        caps.forEach(function (c, k) { c.hidden = k !== i; });
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      fig.classList.add('js');
+      fig.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      fig.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      fig.querySelector('.frame').addEventListener('click', function () { show(i + 1); });
+      show(0);
+    });
+  })();
+</script>
+
+</body>
+</html>
