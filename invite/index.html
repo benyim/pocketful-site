@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocketful: play the daily puzzles with me</title>
+<meta name="description" content="A friend invited you to Pocketful: fifteen daily puzzles, the same boards for everyone, so you can compare scores.">
+<meta property="og:title" content="Play the daily puzzles with me">
+<meta property="og:description" content="Pocketful: a pocketful of daily puzzles. Same boards for both of us, every day.">
+<meta property="og:image" content="https://playpocketful.com/apple-touch-icon.png?v=10">
+<meta name="apple-itunes-app" content="app-id=6792436106">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=10">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=10">
+<style>
+  :root {
+    --ink: #212138;
+    --ink-soft: rgba(33, 33, 56, 0.62);
+    --ink-faint: rgba(33, 33, 56, 0.40);
+    --page: #f3f3f6;
+    --card: #ffffff;
+    --pill: rgba(33, 33, 56, 0.06);
+    --edge: rgba(33, 33, 56, 0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 32px 16px 48px;
+    font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink); background: var(--page);
+  }
+  .card {
+    width: 100%; max-width: 380px;
+    background: var(--card); border: 1px solid var(--edge); border-radius: 28px;
+    padding: 24px; box-shadow: 0 10px 30px rgba(33, 33, 56, 0.08);
+  }
+  .mast { display: flex; align-items: baseline; gap: 8px; }
+  .mast b { font-size: 17px; font-weight: 800; }
+  .mast span { font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: var(--ink-faint); }
+  .mast .date { margin-left: auto; }
+  .game { display: flex; align-items: center; gap: 12px; margin-top: 28px; }
+  .game img { width: 46px; height: 46px; border-radius: 12px; }
+  .game .name { font-size: 24px; font-weight: 800; line-height: 1.1; }
+  .game .tier { font-size: 15px; font-weight: 600; color: var(--ink-soft); }
+  .score { display: flex; align-items: baseline; gap: 6px; margin-top: 10px; }
+  .score b { font-size: 76px; font-weight: 900; letter-spacing: -0.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .score span { font-size: 17px; font-weight: 800; color: var(--ink-soft); }
+  .pills { display: flex; gap: 8px; margin-top: 12px; }
+  .pills span { background: var(--pill); border-radius: 999px; padding: 6px 12px; font-size: 15px; font-weight: 800; }
+  h1 { font-size: 22px; margin: 28px 0 4px; }
+  p { margin: 0; color: var(--ink-soft); line-height: 1.45; }
+  .buttons { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+  .btn {
+    display: block; text-align: center; text-decoration: none;
+    font-size: 17px; font-weight: 800; border-radius: 16px; padding: 16px;
+  }
+  .primary { background: #000; color: #fff; }
+  .secondary { background: var(--pill); color: var(--ink); }
+  .app { display: flex; align-items: center; gap: 14px; }
+  .app img { width: 64px; height: 64px; border-radius: 15px; }
+  .app b { display: block; font-size: 22px; font-weight: 800; line-height: 1.1; }
+  .app span { font-size: 15px; font-weight: 600; color: var(--ink-soft); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<!-- The app's "Invite a friend" link (InviteFriend.swift). With the app
+     installed the universal link opens it; this page is for everyone else. -->
+<div class="card">
+  <div class="app"><img src="/apple-touch-icon.png?v=10" alt=""><div><b>Pocketful</b><span>Daily puzzles</span></div></div>
+  <h1>Play the daily puzzles with me</h1>
+  <p>A friend invited you. Everyone gets the same boards each day, so you can see who solved it better.</p>
+  <div class="buttons">
+    <a class="btn primary" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106?ct=invite&mt=8">Get Pocketful, free</a>
+    <a class="btn secondary" href="pocketful://invite">Open in Pocketful</a>
+  </div>
+</div>
+</body>
+</html>
