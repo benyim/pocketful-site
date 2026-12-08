@@ -6,7 +6,7 @@
 <title>Pocketful: Daily Puzzles</title>
 <meta name="description" content="15 beautiful logic puzzles, a fresh daily set scored out of 10,000, and your friends on the leaderboard. Sudoku, Nonograms and more. Free on iPhone.">
 <meta property="og:title" content="Pocketful: Daily Puzzles">
-<meta property="og:description" content="15 puzzles, one fresh daily, better with friends.">
+<meta property="og:description" content="15 puzzles, one fresh daily, solo or together.">
 <meta property="og:image" content="https://playpocketful.com/apple-touch-icon.png?v=10">
 <meta name="apple-itunes-app" content="app-id=6792436106">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=10">
@@ -408,8 +408,8 @@
   }
 
   /* The paywall's icon row (PaywallView.rowHeader): the 15 icons in hue
-     order across the full width, laid twice end to end and drifting left
-     one cycle at a time, so the loop never seams. Pitch 70 (52 chip + 18
+     order across the full width, laid five times end to end (so even a very wide
+     screen never runs out) and drifting left one cycle at a time, so the loop never seams. Pitch 70 (52 chip + 18
      gap), the app's 42 on 14 scaled up; 15 chips at ~1.7 s each. Icons
      pop in one by one on load. Reduced motion holds it still. */
   .iconrow { overflow: hidden; width: 100%; height: 66px; margin: -8px 0 28px; }
@@ -418,7 +418,7 @@
     width: 52px; height: 52px; margin-right: 18px; border-radius: 22%; flex: none;
     animation: chip-pop 0.5s cubic-bezier(.34,1.56,.64,1) both; animation-delay: calc(0.06s + var(--i) * 0.04s);
   }
-  @keyframes row-drift { to { transform: translateX(-50%); } }
+  @keyframes row-drift { to { transform: translateX(-20%); } }
   @keyframes chip-pop { from { transform: scale(0.01); } to { transform: scale(1); } }
   @media (max-width: 760px) {
     .iconrow { height: 52px; margin: -4px 0 20px; }
@@ -455,11 +455,11 @@
 
 <!-- HERO -->
 <section class="hero heroplay" style="border-top: 0;">
-  <div class="iconrow" aria-hidden="true"><div class="track"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"></div></div>
+  <div class="iconrow" aria-hidden="true"><div class="track"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"><img src="/icons/sudoku.png?v=11" alt="" style="--i:0"><img src="/icons/pipes.png?v=11" alt="" style="--i:1"><img src="/icons/tumble.png?v=11" alt="" style="--i:2"><img src="/icons/nonogram.png?v=11" alt="" style="--i:3"><img src="/icons/quilts.png?v=11" alt="" style="--i:4"><img src="/icons/seeds.png?v=11" alt="" style="--i:5"><img src="/icons/stars.png?v=11" alt="" style="--i:6"><img src="/icons/scoot.png?v=11" alt="" style="--i:7"><img src="/icons/towers.png?v=11" alt="" style="--i:8"><img src="/icons/duets.png?v=11" alt="" style="--i:9"><img src="/icons/slink.png?v=11" alt="" style="--i:10"><img src="/icons/peeks.png?v=11" alt="" style="--i:11"><img src="/icons/sums.png?v=11" alt="" style="--i:12"><img src="/icons/bridges.png?v=11" alt="" style="--i:13"><img src="/icons/inlay.png?v=11" alt="" style="--i:14"></div></div>
   <div class="wrap top">
     <div class="newtag"><svg class="burst l" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 4 L21 15 M36 17 L23 21 M33 33 L22 27"/></svg><span class="pill">New every day!</span><svg class="burst r" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 4 L21 15 M36 17 L23 21 M33 33 L22 27"/></svg></div>
-    <h1 class="v2h1"><span>15 puzzles. One daily.</span><span>Better with friends.</span></h1>
-    <p class="lede">A fresh set every morning, scored out of 10,000, with your friends on the leaderboard.</p>
+    <h1 class="v2h1"><span>15 puzzles. One daily.</span><span>Play solo or together.</span></h1>
+    <p class="lede">A fresh set every morning, scored out of 10,000. Play at your own pace, or see how your friends did.</p>
     <a class="applink" href="https://apps.apple.com/us/app/pocketful-daily-puzzles/id6792436106">Download on the App Store</a>
   </div>
   <div class="duoplay" id="duoplay" aria-label="Real solves from the app, two games at a time">
@@ -477,14 +477,14 @@
   <div class="wrap">
     <div class="kicker">Play with friends</div>
     <h2>See who solved today. Then join in.</h2>
-    <p class="sectionlede">Everyone gets the same boards each day, so every score means something. Your friends' faces show up on the games they've already cracked, and the leaderboard tells you exactly who to catch.</p>
+    <p class="sectionlede">Everyone gets the same boards each day, so every score means something. Your friends' initials pop up on the games they've already cracked, and the leaderboard tells you exactly who to catch.</p>
     <img class="crowd" src="/art/friends.png" alt="Four friends playing Pocketful on their phones">
     <div class="band" style="margin-top: 64px;">
       <div class="copy">
         <h3 style="font-size: clamp(1.5rem, 3.4vw, 2.1rem);">Your friends, right on the board.</h3>
         <p>Sign in with Game Center and Pocketful finds the friends you already have. No new account, no usernames to swap.</p>
         <ul class="ticks">
-          <li>Their faces on today's games, once they've solved them</li>
+          <li>Their initials on today's games, once they've solved them</li>
           <li>A leaderboard for every game, Easy through Expert</li>
           <li>A daily streak board for the ones who never miss</li>
           <li>Invite anyone with a link, right from the Friends tab</li>
